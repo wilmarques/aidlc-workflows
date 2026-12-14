@@ -1,0 +1,83 @@
+AI-DLC doctor
+
+Machine
+  ok    Runtime hook PATH: bun -> <HOME>\.bun\bin\bun.exe (non-interactive baseline)
+  ok    Runtime hook PATH: aidlc is not required by the selected projection
+  ok    Harness CLI: devin 3000.17.16 at <HOME>\AppData\Local\devin\cli\bin\devin.exe
+  ok    Transaction staging: no abandoned directories
+  ok    Transaction recovery: no quarantined directories
+  ok    Devin host availability: standalone CLI and Desktop editor found
+  ok    devin CLI version 3000.17.16 >= 3000.10.21
+  ok    Devin Desktop installation: found at <HOME>\AppData\Local\Programs\Devin\Devin.exe (filesystem discovery only; launch/session execution not verified)
+  ok    Windows uninstall recovery: no pending continuations
+  ok    Update: not checked yet (run `bun --config=.devin/tools/aidlc-bunfig.toml --no-env-file .devin/tools/aidlc.ts update --check` to check)
+
+Project (.devin, Devin CLI)
+  ok    Instruction file: block present, user content preserved; framework-owned file intact
+  ok    Execution mode: source checkout (no machine runtime expected)
+  ok    Project runtime stamp: 2.12.0 (devin)
+  ok    aidlc-write-audit-log.ts present
+  ok    aidlc-sync-workflow-state.ts present
+  ok    aidlc-validate-state.ts present
+  ok    aidlc-log-subagent.ts present
+  ok    aidlc-session-start.ts present
+  ok    aidlc-session-end.ts present
+  ok    aidlc-statusline.ts present
+  ok    aidlc-devin-adapter.ts present
+  ok    hooks.v1.json present (hook wiring)
+  ok    config.json present (permissions + read_config_from)
+  ok    mcp_config.json present (MCP servers)
+  ok    rules/aidlc.md present (standing method rule (auto-loaded pointer))
+  ok    Devin compatibility imports: all 7 documented sources explicitly decided in .devin/config.json
+  ok    Devin compatibility imports: no user-level read_config_from override
+  ok    Devin subagent model: AI-DLC agents use your Devin session's model and effort
+  ok    Devin hook dispatch: all 16 core-hook commands the adapter emits resolve to installed hooks
+  ok    Devin hook execution evidence: SessionStart last ran 2026-12-14T04:50:43.635Z (historical evidence only; current hook approval is not verified)
+  ok    Enabled plugins: all enabled (no selection); enabled stage counts: aidlc=30, bootstrap=3
+  ok    Plugin selection flags: harness.json agrees with stage-graph.json
+  ok    Composed plugin surface: all enabled plugin stages and recorded contributions are present
+  ok    workspace shell ready (.devin/ + aidlc/spaces/default/memory/)
+  ok    active space method copy current (aidlc/.aidlc-engine/active-memory/ holds aidlc/spaces/default/memory/)
+  ok    Submodules: no .gitmodules at workspace root
+  ok    Hooks last fired: continue-workflow 2026-12-14T04:53:17Z, log-subagent 2026-12-14T05:34:06Z, plan-approval-guard 2026-12-14T05:35:54Z, rebuild-stage-graph 2026-12-14T04:48:50Z, record-human-turn 2026-12-14T04:50:44Z, review-freeze 2026-12-14T05:35:54Z, reviewer-scope 2026-12-14T05:35:57Z, run-sensors 2026-12-14T05:32:53Z, session-end 2026-12-14T05:36:33Z, session-start 2026-12-14T04:50:43Z, validate-state 2026-12-14T05:16:34Z, write-audit-log 2026-12-14T05:32:53Z
+  warn  Hook failures, the latest within the last day: continue-workflow x1 (last 2026-12-14T03:24:11Z), top reasons: 1x "engine next returned no parseable directive; allowing stop"; reviewer-scope x5 (last 2026-12-14T05:34:43Z), top reasons: 4x "refused a reviewer dispatch while background subagents are pending", 1x "refused a background reviewer dispatch (unattributable)"
+        fix: a hook hit a failure it could not report at the time and carried on. Read <HOME>\repos\e2e-expense-api-win\aidlc\spaces\default\intents\261214-expense-approval-api\.aidlc-engine\hooks-health\continue-workflow.drops, <HOME>\repos\e2e-expense-api-win\aidlc\spaces\default\intents\261214-expense-approval-api\.aidlc-engine\hooks-health\reviewer-scope.drops for every line and fix the cause; this warning clears 24 hours after the latest failure, or when you delete the files
+  ok    Workspace source boundary binds: 7b594ad19892
+  ok    Runtime locks: none leaked
+  ok    State Version: 8
+  ok    Background-subagent ledger present (aidlc/.aidlc-engine/sessions/subagent-inflight.json, 3 fresh, 0 stale, oldest under 1h old)
+  ok    Orphan worktrees: 0 observed
+  ok    Stale branches: 0 (0 bolt-* observed)
+  ok    Orphan state files: 0 observed
+  ok    Orphan audit: 0 observed
+  ok    Practices staleness: affirmed 0 days ago
+  ok    MERGE_DISPATCH: 0 orphan INVOKED (0 bracketed)
+  ok    Composed scope durability: no composed scopes
+  ok    Duplicate producers: every consumed artifact has a single producer
+  ok    Intent registry: all rows match their record dirs
+  warn  Workspace records: 145 uncommitted change(s) under aidlc/ (advisory - the shared records travel by git; commit & push so teammates get them: `git add aidlc/`, `git commit`, `git push`)
+        fix: add --verbose to see the details, correct the named condition, then run doctor again
+  ok    Plugins: none in this project
+  ok    Models: every agent uses your Devin CLI session's model and effort
+  ok    Flags: no recorded project answers
+  ok    Providers: model access comes with your Devin CLI session; no answer needed
+  ok    Devin usage disabled (opt in with AIDLC_DEVIN_USAGE=1)
+  ok    Workspace siblings: complete projection is present
+  ok    AI-DLC files: not checked, no record of what AI-DLC wrote
+
+Framework integrity
+  ok    Enabled stage compile coverage: every enabled stage file is in the full graph
+  ok    Agent filename/name consistency: all agent files match declared names
+  ok    Scope filename/name consistency: all scope files match declared names
+  ok    Cycle detection: 0 cycles
+  ok    Orphan stage files: 33 graph entries all have files
+  ok    Uncompiled stage files: 0 stage files missing from the compiled graph
+  ok    Scope validation: 11 scopes valid (44 advisories)
+  ok    Schema validation: 33/33 stages validated
+  ok    Graph references: 122 artifacts + edges resolved
+  ok    Keyword overlap: no conflicts
+  ok    Rule drift: 6 team/project rule(s) overlap org policy (review for contradiction): aidlc/spaces/default/memory/team.md ## Way of Working <-> org "AI-DLC's own defaults for the branches and merges it makes."; aidlc/spaces/default/memory/team.md ## Walking Skeleton <-> org "When practices are scope-dependent, select the walking skeleton only when the"; aidlc/spaces/default/memory/team.md ## Testing Posture <-> org "We treat tests as a first-class deliverable in every Bolt."; aidlc/spaces/default/memory/team.md ## Deployment <-> org "We **deploy on merge** to staging environments."; aidlc/spaces/default/memory/team.md ## Code Style <-> org "We defer to project-level configurations:"; aidlc/spaces/default/memory/project.md ## Mandated <-> org "- **Conversation language — resolution**: Every artifact a person reads or reviews is written in the workflow's established conversation language."
+  ok    Paired sensor coverage: no sensor-bound rules (0 feedforward-only)
+
+0 problems, 2 warnings.
+Warnings are advisory - if everything works, ignore them.

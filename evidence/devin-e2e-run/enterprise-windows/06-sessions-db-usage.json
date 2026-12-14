@@ -1,0 +1,17 @@
+{
+  "session_id": "fierce-exoplanet",
+  "model": "swe-2-max-priority",
+  "created_at_epoch": 1797207894,
+  "last_activity_at_epoch": 1797226593,
+  "total_message_rows": 4956,
+  "deduplicated_messages": 3358,
+  "deduplicated_tokens": {
+    "input_tokens": 3993840,
+    "output_tokens": 1082640,
+    "context_input_tokens": 109646000,
+    "total_time_ms": 14040804,
+    "cache_read_tokens": 105652160
+  },
+  "total_acu_cost": 0.0,
+  "total_credit_cost": 0
+}

@@ -1,0 +1,31 @@
+AI-DLC Workflow Status
+==============================
+Project:        Build a multi-tenant expense-approval REST API service in Python (FastAPI): tenants and users with role-based access (employee, approver, admin), token authentication, submitting expenses with receipts metadata, multi-level approval workflow with audit history, PostgreSQL persistence with migrations, unit and integration tests, OpenAPI docs, a Dockerfile and deployment manifests, and basic observability (structured logs, health and metrics endpoints).
+Scope:          enterprise
+Project Type:   new project
+Depth:          Comprehensive (from scope enterprise)
+Phase:          CONSTRUCTION
+Current Stage:  Functional Design (3.1)
+Current Step:   code-generation for unit u1-skeleton
+Status:         Running
+Active Agent:   Architect Agent
+Guard Policy:   strict (from scope enterprise)
+Sensors: on (from scope enterprise)
+Learnings: on (from scope enterprise)
+Summary Confirmation: on (from scope enterprise)
+Plan Approval: on (from scope enterprise)
+Collaborators: on (from scope enterprise)
+Reviewers: adversarial (default)
+Completion:     15/29 stages (52%)
+
+Phase Progress:
+  INITIALIZATION   ███ 3/3
+  IDEATION         ███████ 7/7
+  INCEPTION        ████████ 8/8
+  CONSTRUCTION     ▒░░░░░░ Unit 1 of 5: u1-skeleton at Code Generation, u2-access, u5-packaging, u4-policy and u3-workflow not started
+  OPERATION        ░░░░░░░ 0/7
+
+Last Completed: Delivery Planning (approved by Devin AI)
+Next Stage:     Code Generation for u1-skeleton
+
+Devin session usage unavailable. Run this command from the current Devin CLI conversation with AI-DLC hooks enabled. ACU usage unavailable.
