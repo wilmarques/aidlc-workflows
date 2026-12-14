@@ -1,0 +1,14 @@
+== sessions in workspace
+id          model               backend_type  created              last                 total_acu_cost  total_credit_cost
+----------  ------------------  ------------  -------------------  -------------------  --------------  -----------------
+rune-chair  swe-2-max-priority  windsurf      2026-12-14 00:26:10  2026-12-14 20:14:52  0.0             0                
+== per-model token totals (dedup session_id,message_id)
+model               calls  input     output   context_input  cache_read  cache_creation
+------------------  -----  --------  -------  -------------  ----------  --------------
+swe-2-max-priority  3993   17831247  3782735  399184623      381353376                 
+swe-2-medium        2      13246     49       15230          1984                      
+TOTAL               3995   17844493  3782784  399199853      381355360                 
+== raw node rows vs deduped
+assistant_rows_with_metrics
+---------------------------
+8151                       

@@ -1,0 +1,63 @@
+# Stage timing from audit receipts
+
+Durations pair each completion to its most recent matching start. A dash means no matching start in the captured audit; this is not CPU/model time. Reopens and overlapping stage/Unit rows are not additive.
+
+| Unit | Stage | Start (UTC) | End (UTC) | Elapsed |
+| --- | --- | --- | --- | --- |
+| — | workspace-scaffold | 2026-12-14T00:24:23Z | 2026-12-14T00:24:23Z | 0:00:00 |
+| — | workspace-detection | 2026-12-14T00:24:23Z | 2026-12-14T00:24:23Z | 0:00:00 |
+| — | state-init | 2026-12-14T00:24:23Z | 2026-12-14T00:24:23Z | 0:00:00 |
+| — | intent-capture | 2026-12-14T00:24:23Z | 2026-12-14T00:38:22Z | 0:13:59 |
+| — | market-research | 2026-12-14T00:38:22Z | 2026-12-14T00:44:08Z | 0:05:46 |
+| — | feasibility | 2026-12-14T00:44:08Z | 2026-12-14T00:48:34Z | 0:04:26 |
+| — | scope-definition | 2026-12-14T00:48:34Z | 2026-12-14T00:52:17Z | 0:03:43 |
+| — | team-formation | 2026-12-14T00:52:17Z | 2026-12-14T00:56:42Z | 0:04:25 |
+| — | rough-mockups | 2026-12-14T00:56:42Z | 2026-12-14T01:07:30Z | 0:10:48 |
+| — | approval-handoff | 2026-12-14T01:07:30Z | 2026-12-14T01:10:47Z | 0:03:17 |
+| — | practices-discovery | 2026-12-14T01:10:47Z | 2026-12-14T01:29:03Z | 0:18:16 |
+| — | requirements-analysis | 2026-12-14T01:29:03Z | 2026-12-14T01:52:25Z | 0:23:22 |
+| — | user-stories | 2026-12-14T01:52:25Z | 2026-12-14T02:31:43Z | 0:39:18 |
+| — | refined-mockups | 2026-12-14T02:31:43Z | 2026-12-14T02:50:33Z | 0:18:50 |
+| — | domain-design | 2026-12-14T02:50:33Z | 2026-12-14T03:17:15Z | 0:26:42 |
+| — | units-generation | 2026-12-14T03:17:15Z | 2026-12-14T03:34:38Z | 0:17:23 |
+| — | contract-design | 2026-12-14T03:34:38Z | 2026-12-14T04:02:20Z | 0:27:42 |
+| — | delivery-planning | 2026-12-14T04:02:20Z | 2026-12-14T04:08:24Z | 0:06:04 |
+| u0-foundation | functional-design | 2026-12-14T04:35:02Z | 2026-12-14T04:35:02Z | 0:00:00 |
+| u0-foundation | nfr-requirements | 2026-12-14T04:59:12Z | 2026-12-14T04:59:12Z | 0:00:00 |
+| u0-foundation | nfr-design | 2026-12-14T05:16:26Z | 2026-12-14T05:16:26Z | 0:00:00 |
+| u0-foundation | infrastructure-design | 2026-12-14T05:29:11Z | 2026-12-14T05:29:11Z | 0:00:00 |
+| u0-foundation | code-generation | 2026-12-14T06:23:27Z | 2026-12-14T06:23:28Z | 0:00:01 |
+| u1-observability | functional-design | 2026-12-14T06:55:18Z | 2026-12-14T06:55:18Z | 0:00:00 |
+| u1-observability | nfr-requirements | 2026-12-14T07:08:06Z | 2026-12-14T07:08:06Z | 0:00:00 |
+| u1-observability | nfr-design | 2026-12-14T07:23:56Z | 2026-12-14T07:23:56Z | 0:00:00 |
+| u1-observability | functional-design | 2026-12-14T07:57:36Z | 2026-12-14T07:57:37Z | 0:00:01 |
+| u1-observability | nfr-requirements | 2026-12-14T08:15:25Z | 2026-12-14T08:15:25Z | 0:00:00 |
+| u1-observability | nfr-design | 2026-12-14T08:26:11Z | 2026-12-14T08:26:11Z | 0:00:00 |
+| u1-observability | infrastructure-design | 2026-12-14T08:40:56Z | 2026-12-14T08:40:56Z | 0:00:00 |
+| u1-observability | code-generation | 2026-12-14T10:01:36Z | 2026-12-14T10:01:37Z | 0:00:01 |
+| u2-authentication | functional-design | 2026-12-14T10:26:07Z | 2026-12-14T10:26:08Z | 0:00:01 |
+| u2-authentication | nfr-requirements | 2026-12-14T10:52:17Z | 2026-12-14T10:52:17Z | 0:00:00 |
+| u2-authentication | nfr-requirements | 2026-12-14T11:22:18Z | 2026-12-14T11:22:18Z | 0:00:00 |
+| u2-authentication | nfr-design | 2026-12-14T11:51:26Z | 2026-12-14T11:51:27Z | 0:00:01 |
+| u2-authentication | infrastructure-design | 2026-12-14T12:07:00Z | 2026-12-14T12:07:00Z | 0:00:00 |
+| u2-authentication | code-generation | 2026-12-14T12:55:06Z | 2026-12-14T12:55:06Z | 0:00:00 |
+| u0-foundation | functional-design | 2026-12-14T13:05:10Z | 2026-12-14T13:05:16Z | 0:00:06 |
+| u0-foundation | nfr-requirements | 2026-12-14T13:05:47Z | 2026-12-14T13:05:48Z | 0:00:01 |
+| u0-foundation | nfr-design | 2026-12-14T13:06:05Z | 2026-12-14T13:06:05Z | 0:00:00 |
+| u0-foundation | infrastructure-design | 2026-12-14T13:06:17Z | 2026-12-14T13:06:18Z | 0:00:01 |
+| u0-foundation | code-generation | 2026-12-14T13:08:31Z | 2026-12-14T13:34:25Z | 0:25:54 |
+| u2-authentication | functional-design | 2026-12-14T14:32:22Z | 2026-12-14T14:32:27Z | 0:00:05 |
+| u2-authentication | nfr-requirements | 2026-12-14T14:32:54Z | 2026-12-14T14:32:54Z | 0:00:00 |
+| u2-authentication | nfr-design | 2026-12-14T14:33:14Z | 2026-12-14T14:33:14Z | 0:00:00 |
+| u2-authentication | infrastructure-design | 2026-12-14T14:33:27Z | 2026-12-14T14:33:28Z | 0:00:01 |
+| u2-authentication | code-generation | 2026-12-14T15:09:16Z | 2026-12-14T15:09:16Z | 0:00:00 |
+| u2-authentication | functional-design | 2026-12-14T15:24:27Z | 2026-12-14T15:24:28Z | 0:00:01 |
+| u2-authentication | nfr-requirements | 2026-12-14T15:25:25Z | 2026-12-14T15:25:26Z | 0:00:01 |
+| u2-authentication | nfr-design | 2026-12-14T15:25:58Z | 2026-12-14T15:25:58Z | 0:00:00 |
+| u2-authentication | infrastructure-design | 2026-12-14T15:26:21Z | 2026-12-14T15:26:22Z | 0:00:01 |
+| u2-authentication | code-generation | 2026-12-14T15:38:29Z | 2026-12-14T15:38:29Z | 0:00:00 |
+| u3-audit | functional-design | 2026-12-14T17:07:39Z | 2026-12-14T17:07:39Z | 0:00:00 |
+| u3-audit | nfr-requirements | 2026-12-14T17:42:43Z | 2026-12-14T17:42:44Z | 0:00:01 |
+| u3-audit | nfr-design | 2026-12-14T18:08:09Z | 2026-12-14T18:08:09Z | 0:00:00 |
+| u3-audit | infrastructure-design | 2026-12-14T18:28:27Z | 2026-12-14T18:28:27Z | 0:00:00 |
+| u3-audit | code-generation | 2026-12-14T19:38:53Z | 2026-12-14T19:38:53Z | 0:00:00 |

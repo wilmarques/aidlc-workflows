@@ -1,0 +1,15 @@
+{
+  "session_id": "fierce-exoplanet",
+  "parent_model": "swe-2-max-priority",
+  "subagent_model_pin": "swe-2-flash-medium-priority (all 14 agents, applied before Turn 65)",
+  "created_at": 1797207894,
+  "last_activity_at": 1797279491,
+  "dedup_messages_with_usage": 4019,
+  "input_tokens": 19976656,
+  "output_tokens": 2628830,
+  "cache_read_tokens": 348095136,
+  "cache_creation_tokens": 0,
+  "context_input_tokens": 368071792,
+  "total_acu_cost": 0.0,
+  "total_credit_cost": 0
+}

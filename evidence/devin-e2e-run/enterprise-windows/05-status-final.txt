@@ -1,0 +1,46 @@
+AI-DLC Workflow Status
+==============================
+Project:        Build a multi-tenant expense-approval REST API service in Python (FastAPI): tenants and users with role-based access (employee, approver, admin), token authentication, submitting expenses with receipts metadata, multi-level approval workflow with audit history, PostgreSQL persistence with migrations, unit and integration tests, OpenAPI docs, a Dockerfile and deployment manifests, and basic observability (structured logs, health and metrics endpoints).
+Scope:          enterprise
+Project Type:   new project
+Depth:          Comprehensive (from scope enterprise)
+Phase:          CONSTRUCTION
+Current Stage:  Code Generation (3.5)
+Status:         Running
+Active Agent:   Developer Agent
+Guard Policy:   strict (from scope enterprise)
+Sensors: on (from scope enterprise)
+Learnings: on (from scope enterprise)
+Summary Confirmation: on (from scope enterprise)
+Plan Approval: on (from scope enterprise)
+Collaborators: on (from scope enterprise)
+Reviewers: adversarial (default)
+Completion:     19/29 stages (66%)
+
+Phase Progress:
+  INITIALIZATION   â–ˆâ–ˆâ–ˆ 3/3
+  IDEATION         â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆ 7/7
+  INCEPTION        â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆ 8/8
+  CONSTRUCTION     â–ˆâ–ˆâ–ˆâ–ˆâ–’â–‘â–‘ Unit 4 of 5: u1-skeleton, u2-access and u5-packaging done, u4-policy at Code Generation, u3-workflow skipped
+  OPERATION        â–‘â–‘â–‘â–‘â–‘â–‘â–‘ 0/7
+
+Last Completed: Infrastructure Design
+Next Stage:     Code Generation for u4-policy
+
+Devin session usage unavailable. Run this command from the current Devin CLI conversation with AI-DLC hooks enabled. ACU usage unavailable.
+
+--- config models --show ---
+Model policy for devin
+
+Preset: none (shipped defaults)
+
+All 14 agents inherit your session model and effort, except:
+  Deciding (9 agents): swe-2-flash-medium-priority / inherit
+    Recorded override: agent-exception; model local, effort shipped default.
+  Reviewing (2 agents): swe-2-flash-medium-priority / inherit
+    Recorded override: agent-exception; model local, effort shipped default.
+  Writing up (3 agents): swe-2-flash-medium-priority / inherit
+    Recorded override: agent-exception; model local, effort shipped default.
+
+Recorded in: aidlc.settings.local.json
+Full per-agent list: bun --config=.devin/tools/aidlc-bunfig.toml --no-env-file .devin/tools/aidlc.ts config models --show --json

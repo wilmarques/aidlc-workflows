@@ -1,0 +1,22 @@
+{
+  "session_id": "potent-lawyer",
+  "session_model": "swe-2-max-priority",
+  "backend_type": "windsurf",
+  "generation_models": [
+    "swe-2-max-priority"
+  ],
+  "assistant_metric_rows": 609,
+  "distinct_message_ids": 300,
+  "rows_missing_message_id": 0,
+  "duplicate_rows": 309,
+  "conflicting_message_ids": 0,
+  "token_totals": {
+    "input_tokens": 926551,
+    "output_tokens": 190549,
+    "context_input_tokens": 28959447,
+    "cache_read_tokens": 28032896,
+    "cache_creation_tokens": null
+  },
+  "total_acu_cost": 0.0,
+  "total_credit_cost": 0
+}

@@ -1,0 +1,5 @@
+All done! ✨ 🍰 ✨
+77 files would be left unchanged.
+All checks passed!
+Success: no issues found in 30 source files
+black=0 ruff=0 mypy=0

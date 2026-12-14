@@ -1,0 +1,18 @@
+AI-DLC doctor
+
+Machine
+  ok    all 10 checks passed
+
+Project (.devin, Devin CLI)
+  warn  Hook failures, the latest within the last day: continue-workflow x1 (last 2026-12-14T03:24:11Z), top reasons: 1x "engine next returned no parseable directive; allowing stop"; reviewer-scope x17 (last 2026-12-14T20:17:25Z), top reasons: 16x "refused a reviewer dispatch while background subagents are pending", 1x "refused a background reviewer dispatch (unattributable)"
+        fix: a hook hit a failure it could not report at the time and carried on. Read <home>\repos\e2e-expense-api-win\aidlc\spaces\default\intents\261214-expense-approval-api\.aidlc-engine\hooks-health\continue-workflow.drops, <home>\repos\e2e-expense-api-win\aidlc\spaces\default\intents\261214-expense-approval-api\.aidlc-engine\hooks-health\reviewer-scope.drops for every line and fix the cause; this warning clears 24 hours after the latest failure, or when you delete the files
+  warn  Workspace records: 291 uncommitted change(s) under aidlc/ (advisory - the shared records travel by git; commit & push so teammates get them: `git add aidlc/`, `git commit`, `git push`)
+        fix: add --verbose to see the details, correct the named condition, then run doctor again
+  ok    49 checks passed
+
+Framework integrity
+  ok    all 12 checks passed
+
+0 problems, 2 warnings.
+Warnings are advisory - if everything works, ignore them.
+Add --verbose to see every check.

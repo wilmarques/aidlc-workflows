@@ -1,0 +1,14 @@
+OS: Windows Server 2022 (MSYS_NT-10.0-20348 x86_64)
+Branch: feat/devin-harness @ 63479281e
+Devin CLI: devin 3000.17.16 (fd34b432f577)
+Bun: 1.4.4
+Git: git version 2.47.1.windows.1
+Python: Python 3.13.12
+Model ID: swe-2-max-priority (SWE-2 Max Priority, paid tier: $0.5/1M in, $0.05/1M cached, $2.5/1M out)
+Install Channel: source-copy (bun scripts/package.ts -> dist/devin/ copied verbatim into fresh git repo; native aidlc.exe binary requires a staged release directory)
+Session ID: fierce-exoplanet
+Intent ID: 261214-expense-approval-api
+Scope: enterprise (29 stages)
+Run Started (UTC): 2026-12-14T00:24:51Z
+Run Stopped (UTC): 2026-12-14T05:36:33Z
+Total Wall-Clock Duration: 5h 11m 42s
