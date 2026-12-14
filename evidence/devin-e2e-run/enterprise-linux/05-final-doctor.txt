@@ -1,0 +1,28 @@
+AI-DLC doctor
+
+Machine
+  fail  Installed runtime: active version marker unavailable
+        fix: run `aidlc config --harness <name>`
+  fail  Command pointer is missing or does not select an active version
+        fix: re-run `aidlc update --version <version> --from <release-directory>`
+  warn  Update: update check unavailable while offline
+        fix: run `aidlc update --check`
+  ok    10 checks passed
+
+Project (.devin, Devin CLI)
+  warn  Hook failures, the latest within the last day: reviewer-scope x698 (last 2026-12-14T15:58:54Z), top reasons: 693x "reviewer dispatch record is malformed; enforcement skipped", 4x "refused a reviewer dispatch while background subagents are pending", 1x "refused a background reviewer dispatch (unattributable)"; log-subagent x7 (last 2026-12-14T09:25:46Z), top reasons: 7x "unclassified read_subagent output"
+        fix: a hook hit a failure it could not report at the time and carried on. Read <project>/aidlc/spaces/default/intents/261214-expense-approval-api/.aidlc-engine/hooks-health/reviewer-scope.drops, <project>/aidlc/spaces/default/intents/261214-expense-approval-api/.aidlc-engine/hooks-health/log-subagent.drops for every line and fix the cause; this warning clears 24 hours after the latest failure, or when you delete the files
+  warn  Workspace records: 301 uncommitted change(s) under aidlc/ (advisory - the shared records travel by git; commit & push so teammates get them)
+        fix: add --verbose to see the details, correct the named condition, then run doctor again
+  warn  git does not track AI-DLC's setup for Devin CLI in this project yet: .devin/, aidlc/, .gitattributes, .gitignore and AGENTS.md. Commit them so teammates who use Devin CLI get the same setup.
+        fix: add --verbose to see the details, correct the named condition, then run doctor again
+  warn  Devin session usage unavailable: Run this command from the current Devin CLI conversation with AI-DLC hooks enabled.
+        fix: add --verbose to see the details, correct the named condition, then run doctor again
+  ok    46 checks passed
+
+Framework integrity
+  ok    all 12 checks passed
+
+2 problems, 5 warnings.
+Warnings are advisory - if everything works, ignore them.
+Add --verbose to see every check.

@@ -1,0 +1,30 @@
+AI-DLC Workflow Status
+==============================
+Project:        Build a multi-tenant expense-approval REST API service in Python (FastAPI): tenants and users with role-based access (employee, approver, admin), token authentication, submitting expenses with receipts metadata, multi-level approval workflow with audit history, PostgreSQL persistence with migrations, unit and integration tests, OpenAPI docs, a Dockerfile and deployment manifests, and basic observability (structured logs, health and metrics endpoints).
+Scope:          enterprise
+Project Type:   new project
+Depth:          Comprehensive (from scope enterprise)
+Phase:          INCEPTION
+Current Stage:  Practices Discovery (2.2)
+Status:         Running
+Active Agent:   Pipeline & Deploy Agent
+Guard Policy:   strict (from scope enterprise)
+Sensors: on (from scope enterprise)
+Learnings: on (from scope enterprise)
+Summary Confirmation: on (from scope enterprise)
+Plan Approval: on (from scope enterprise)
+Collaborators: on (from scope enterprise)
+Reviewers: adversarial (default)
+Completion:     7/29 stages (24%)
+
+Phase Progress:
+  INITIALIZATION   ███ 3/3
+  IDEATION         ███████ 7/7
+  INCEPTION        ▒░░░░░░░ 0/8
+  CONSTRUCTION     ░░░░░░░ 0/7
+  OPERATION        ░░░░░░░ 0/7
+
+Last Completed: Approval & Handoff (approved by Devin AI)
+Next Stage:     Requirements Analysis
+
+Devin session tokens: 926,551 uncached input, 190,549 output, 28,959,447 context input, 28,032,896 cache read, unreported cache creation (reported counters). ACU usage unavailable.

@@ -1,0 +1,202 @@
+{"Timestamp": "2026-12-14T00:24:23Z", "Event": "WORKFLOW_STARTED"}
+{"Timestamp": "2026-12-14T00:24:23Z", "Event": "PHASE_STARTED", "Phase": "initialization"}
+{"Timestamp": "2026-12-14T00:24:23Z", "Event": "STAGE_STARTED", "Stage": "workspace-scaffold"}
+{"Timestamp": "2026-12-14T00:24:23Z", "Event": "STAGE_COMPLETED", "Stage": "workspace-scaffold", "Details": "5 in-scope phase dirs + verification/ + space-level knowledge/ ensured"}
+{"Timestamp": "2026-12-14T00:24:23Z", "Event": "STAGE_STARTED", "Stage": "workspace-detection"}
+{"Timestamp": "2026-12-14T00:24:23Z", "Event": "STAGE_COMPLETED", "Stage": "workspace-detection", "Details": "Classified Greenfield; languages=Unknown; frameworks=Unknown"}
+{"Timestamp": "2026-12-14T00:24:23Z", "Event": "STAGE_STARTED", "Stage": "state-init"}
+{"Timestamp": "2026-12-14T00:24:23Z", "Event": "STAGE_COMPLETED", "Stage": "state-init", "Details": "State initialized: enterprise scope, 29 stages, routing to intent-capture"}
+{"Timestamp": "2026-12-14T00:24:23Z", "Event": "PHASE_COMPLETED", "From phase": "initialization", "To phase": "ideation", "Stages completed": "3"}
+{"Timestamp": "2026-12-14T00:24:23Z", "Event": "PHASE_VERIFIED", "Phase boundary": "initialization \u2192 ideation"}
+{"Timestamp": "2026-12-14T00:24:23Z", "Event": "PHASE_STARTED", "Phase": "ideation"}
+{"Timestamp": "2026-12-14T00:24:23Z", "Event": "STAGE_STARTED", "Stage": "intent-capture"}
+{"Timestamp": "2026-12-14T00:38:22Z", "Event": "GATE_APPROVED", "Stage": "intent-capture"}
+{"Timestamp": "2026-12-14T00:38:22Z", "Event": "STAGE_COMPLETED", "Stage": "intent-capture", "Details": "Stage Intent Capture & Framing approved by gate"}
+{"Timestamp": "2026-12-14T00:38:22Z", "Event": "STAGE_STARTED", "Stage": "market-research"}
+{"Timestamp": "2026-12-14T00:44:08Z", "Event": "GATE_APPROVED", "Stage": "market-research"}
+{"Timestamp": "2026-12-14T00:44:08Z", "Event": "STAGE_COMPLETED", "Stage": "market-research", "Details": "Stage Market Research approved by gate"}
+{"Timestamp": "2026-12-14T00:44:08Z", "Event": "STAGE_STARTED", "Stage": "feasibility"}
+{"Timestamp": "2026-12-14T00:48:34Z", "Event": "GATE_APPROVED", "Stage": "feasibility"}
+{"Timestamp": "2026-12-14T00:48:34Z", "Event": "STAGE_COMPLETED", "Stage": "feasibility", "Details": "Stage Feasibility & Constraints approved by gate"}
+{"Timestamp": "2026-12-14T00:48:34Z", "Event": "STAGE_STARTED", "Stage": "scope-definition"}
+{"Timestamp": "2026-12-14T00:52:17Z", "Event": "GATE_APPROVED", "Stage": "scope-definition"}
+{"Timestamp": "2026-12-14T00:52:17Z", "Event": "STAGE_COMPLETED", "Stage": "scope-definition", "Details": "Stage Scope Definition approved by gate"}
+{"Timestamp": "2026-12-14T00:52:17Z", "Event": "STAGE_STARTED", "Stage": "team-formation"}
+{"Timestamp": "2026-12-14T00:56:42Z", "Event": "GATE_APPROVED", "Stage": "team-formation"}
+{"Timestamp": "2026-12-14T00:56:42Z", "Event": "STAGE_COMPLETED", "Stage": "team-formation", "Details": "Stage Team Formation approved by gate"}
+{"Timestamp": "2026-12-14T00:56:42Z", "Event": "STAGE_STARTED", "Stage": "rough-mockups"}
+{"Timestamp": "2026-12-14T01:07:30Z", "Event": "GATE_APPROVED", "Stage": "rough-mockups"}
+{"Timestamp": "2026-12-14T01:07:30Z", "Event": "STAGE_COMPLETED", "Stage": "rough-mockups", "Details": "Stage Rough Mockups approved by gate"}
+{"Timestamp": "2026-12-14T01:07:30Z", "Event": "STAGE_STARTED", "Stage": "approval-handoff"}
+{"Timestamp": "2026-12-14T01:10:47Z", "Event": "GATE_APPROVED", "Stage": "approval-handoff"}
+{"Timestamp": "2026-12-14T01:10:47Z", "Event": "STAGE_COMPLETED", "Stage": "approval-handoff", "Details": "Stage Approval & Handoff approved by gate"}
+{"Timestamp": "2026-12-14T01:10:47Z", "Event": "PHASE_COMPLETED", "From phase": "ideation", "To phase": "inception", "Stages completed": "10"}
+{"Timestamp": "2026-12-14T01:10:47Z", "Event": "PHASE_VERIFIED", "Phase boundary": "ideation \u2192 inception"}
+{"Timestamp": "2026-12-14T01:10:47Z", "Event": "PHASE_STARTED", "Phase": "inception"}
+{"Timestamp": "2026-12-14T01:10:47Z", "Event": "STAGE_STARTED", "Stage": "practices-discovery"}
+{"Timestamp": "2026-12-14T01:29:03Z", "Event": "GATE_APPROVED", "Stage": "practices-discovery"}
+{"Timestamp": "2026-12-14T01:29:03Z", "Event": "STAGE_COMPLETED", "Stage": "practices-discovery", "Details": "Stage Practices Discovery approved by gate"}
+{"Timestamp": "2026-12-14T01:29:03Z", "Event": "STAGE_STARTED", "Stage": "requirements-analysis"}
+{"Timestamp": "2026-12-14T01:52:25Z", "Event": "GATE_APPROVED", "Stage": "requirements-analysis"}
+{"Timestamp": "2026-12-14T01:52:25Z", "Event": "STAGE_COMPLETED", "Stage": "requirements-analysis", "Details": "Stage Requirements Analysis approved by gate"}
+{"Timestamp": "2026-12-14T01:52:25Z", "Event": "STAGE_STARTED", "Stage": "user-stories"}
+{"Timestamp": "2026-12-14T02:31:43Z", "Event": "GATE_APPROVED", "Stage": "user-stories"}
+{"Timestamp": "2026-12-14T02:31:43Z", "Event": "STAGE_COMPLETED", "Stage": "user-stories", "Details": "Stage User Stories approved by gate"}
+{"Timestamp": "2026-12-14T02:31:43Z", "Event": "STAGE_STARTED", "Stage": "refined-mockups"}
+{"Timestamp": "2026-12-14T02:50:33Z", "Event": "GATE_APPROVED", "Stage": "refined-mockups"}
+{"Timestamp": "2026-12-14T02:50:33Z", "Event": "STAGE_COMPLETED", "Stage": "refined-mockups", "Details": "Stage Refined Mockups approved by gate"}
+{"Timestamp": "2026-12-14T02:50:33Z", "Event": "STAGE_STARTED", "Stage": "domain-design"}
+{"Timestamp": "2026-12-14T03:17:15Z", "Event": "GATE_APPROVED", "Stage": "domain-design"}
+{"Timestamp": "2026-12-14T03:17:15Z", "Event": "STAGE_COMPLETED", "Stage": "domain-design", "Details": "Stage Domain Design approved by gate"}
+{"Timestamp": "2026-12-14T03:17:15Z", "Event": "STAGE_STARTED", "Stage": "units-generation"}
+{"Timestamp": "2026-12-14T03:34:38Z", "Event": "GATE_APPROVED", "Stage": "units-generation"}
+{"Timestamp": "2026-12-14T03:34:38Z", "Event": "STAGE_COMPLETED", "Stage": "units-generation", "Details": "Stage Units Generation approved by gate"}
+{"Timestamp": "2026-12-14T03:34:38Z", "Event": "STAGE_STARTED", "Stage": "contract-design"}
+{"Timestamp": "2026-12-14T04:02:20Z", "Event": "GATE_APPROVED", "Stage": "contract-design"}
+{"Timestamp": "2026-12-14T04:02:20Z", "Event": "STAGE_COMPLETED", "Stage": "contract-design", "Details": "Stage Contract Design approved by gate"}
+{"Timestamp": "2026-12-14T04:02:20Z", "Event": "STAGE_STARTED", "Stage": "delivery-planning"}
+{"Timestamp": "2026-12-14T04:08:24Z", "Event": "GATE_APPROVED", "Stage": "delivery-planning"}
+{"Timestamp": "2026-12-14T04:08:24Z", "Event": "STAGE_COMPLETED", "Stage": "delivery-planning", "Details": "Stage Delivery Planning approved by gate"}
+{"Timestamp": "2026-12-14T04:08:24Z", "Event": "PHASE_COMPLETED", "From phase": "inception", "To phase": "construction", "Stages completed": "18"}
+{"Timestamp": "2026-12-14T04:08:24Z", "Event": "PHASE_VERIFIED", "Phase boundary": "inception \u2192 construction"}
+{"Timestamp": "2026-12-14T04:08:24Z", "Event": "PHASE_STARTED", "Phase": "construction"}
+{"Timestamp": "2026-12-14T04:08:24Z", "Event": "STAGE_STARTED", "Stage": "functional-design"}
+{"Timestamp": "2026-12-14T04:35:02Z", "Event": "UNIT_STARTED", "Stage": "functional-design", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T04:35:02Z", "Event": "UNIT_COMPLETED", "Stage": "functional-design", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T04:59:12Z", "Event": "UNIT_STARTED", "Stage": "nfr-requirements", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T04:59:12Z", "Event": "UNIT_COMPLETED", "Stage": "nfr-requirements", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T05:16:26Z", "Event": "UNIT_STARTED", "Stage": "nfr-design", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T05:16:26Z", "Event": "UNIT_COMPLETED", "Stage": "nfr-design", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T05:29:11Z", "Event": "UNIT_STARTED", "Stage": "infrastructure-design", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T05:29:11Z", "Event": "UNIT_COMPLETED", "Stage": "infrastructure-design", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T06:23:27Z", "Event": "UNIT_STARTED", "Stage": "code-generation", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T06:23:28Z", "Event": "UNIT_COMPLETED", "Stage": "code-generation", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T06:23:58Z", "Event": "CHECKPOINT_VERIFICATION_RECORDED", "Unit": "u0-foundation", "Stage": "code-generation", "Fingerprint": "sha256:b94e8c0faac507e8d0175346ad2470b2fff0f534b8b727eb0ddbd16be56d4fc0", "Exit Code": "1", "Verified": "false"}
+{"Timestamp": "2026-12-14T06:24:33Z", "Event": "CHECKPOINT_VERIFICATION_RECORDED", "Unit": "u0-foundation", "Stage": "code-generation", "Fingerprint": "sha256:b94e8c0faac507e8d0175346ad2470b2fff0f534b8b727eb0ddbd16be56d4fc0", "Exit Code": "0", "Verified": "true"}
+{"Timestamp": "2026-12-14T06:25:41Z", "Event": "GATE_APPROVED", "Unit": "u0-foundation", "Stage": "code-generation", "Gate Stages": "functional-design, nfr-requirements, nfr-design, infrastructure-design, code-generation", "Checkpoint": "walking-skeleton", "Fingerprint": "sha256:b94e8c0faac507e8d0175346ad2470b2fff0f534b8b727eb0ddbd16be56d4fc0"}
+{"Timestamp": "2026-12-14T06:55:18Z", "Event": "UNIT_STARTED", "Stage": "functional-design", "Unit": "u1-observability"}
+{"Timestamp": "2026-12-14T06:55:18Z", "Event": "UNIT_COMPLETED", "Stage": "functional-design", "Unit": "u1-observability"}
+{"Timestamp": "2026-12-14T07:08:06Z", "Event": "UNIT_STARTED", "Stage": "nfr-requirements", "Unit": "u1-observability"}
+{"Timestamp": "2026-12-14T07:08:06Z", "Event": "UNIT_COMPLETED", "Stage": "nfr-requirements", "Unit": "u1-observability"}
+{"Timestamp": "2026-12-14T07:23:56Z", "Event": "UNIT_STARTED", "Stage": "nfr-design", "Unit": "u1-observability"}
+{"Timestamp": "2026-12-14T07:23:56Z", "Event": "UNIT_COMPLETED", "Stage": "nfr-design", "Unit": "u1-observability"}
+{"Timestamp": "2026-12-14T07:57:36Z", "Event": "UNIT_STARTED", "Stage": "functional-design", "Unit": "u1-observability"}
+{"Timestamp": "2026-12-14T07:57:37Z", "Event": "UNIT_COMPLETED", "Stage": "functional-design", "Unit": "u1-observability"}
+{"Timestamp": "2026-12-14T08:15:25Z", "Event": "UNIT_STARTED", "Stage": "nfr-requirements", "Unit": "u1-observability"}
+{"Timestamp": "2026-12-14T08:15:25Z", "Event": "UNIT_COMPLETED", "Stage": "nfr-requirements", "Unit": "u1-observability"}
+{"Timestamp": "2026-12-14T08:26:11Z", "Event": "UNIT_STARTED", "Stage": "nfr-design", "Unit": "u1-observability"}
+{"Timestamp": "2026-12-14T08:26:11Z", "Event": "UNIT_COMPLETED", "Stage": "nfr-design", "Unit": "u1-observability"}
+{"Timestamp": "2026-12-14T08:40:56Z", "Event": "UNIT_STARTED", "Stage": "infrastructure-design", "Unit": "u1-observability"}
+{"Timestamp": "2026-12-14T08:40:56Z", "Event": "UNIT_COMPLETED", "Stage": "infrastructure-design", "Unit": "u1-observability"}
+{"Timestamp": "2026-12-14T10:01:36Z", "Event": "UNIT_STARTED", "Stage": "code-generation", "Unit": "u1-observability"}
+{"Timestamp": "2026-12-14T10:01:37Z", "Event": "UNIT_COMPLETED", "Stage": "code-generation", "Unit": "u1-observability"}
+{"Timestamp": "2026-12-14T10:02:42Z", "Event": "CHECKPOINT_VERIFICATION_RECORDED", "Unit": "u1-observability", "Stage": "code-generation", "Fingerprint": "sha256:84c5d8c781f084d588f59cfa2fcdc01bbee9e26bc56bbeceed0592d9e2d7aaf8", "Exit Code": "0", "Verified": "true"}
+{"Timestamp": "2026-12-14T10:03:22Z", "Event": "GATE_APPROVED", "Unit": "u1-observability", "Stage": "code-generation", "Gate Stages": "functional-design, nfr-requirements, nfr-design, infrastructure-design, code-generation", "Checkpoint": "construction-unit", "Fingerprint": "sha256:84c5d8c781f084d588f59cfa2fcdc01bbee9e26bc56bbeceed0592d9e2d7aaf8"}
+{"Timestamp": "2026-12-14T10:26:07Z", "Event": "UNIT_STARTED", "Stage": "functional-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T10:26:08Z", "Event": "UNIT_COMPLETED", "Stage": "functional-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T10:52:17Z", "Event": "UNIT_STARTED", "Stage": "nfr-requirements", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T10:52:17Z", "Event": "UNIT_COMPLETED", "Stage": "nfr-requirements", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T11:22:18Z", "Event": "UNIT_STARTED", "Stage": "nfr-requirements", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T11:22:18Z", "Event": "UNIT_COMPLETED", "Stage": "nfr-requirements", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T11:51:26Z", "Event": "UNIT_STARTED", "Stage": "nfr-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T11:51:27Z", "Event": "UNIT_COMPLETED", "Stage": "nfr-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T12:07:00Z", "Event": "UNIT_STARTED", "Stage": "infrastructure-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T12:07:00Z", "Event": "UNIT_COMPLETED", "Stage": "infrastructure-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T12:55:06Z", "Event": "UNIT_STARTED", "Stage": "code-generation", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T12:55:06Z", "Event": "UNIT_COMPLETED", "Stage": "code-generation", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T12:55:49Z", "Event": "CHECKPOINT_VERIFICATION_RECORDED", "Unit": "u2-authentication", "Stage": "code-generation", "Fingerprint": "sha256:5ff67eca2b8f4a033dd2881e77936dc13409cbfefc8ad79fa6c56e9536bbcd69", "Exit Code": "0", "Verified": "true"}
+{"Timestamp": "2026-12-14T13:03:16Z", "Event": "CHECKPOINT_VERIFICATION_RECORDED", "Unit": "u0-foundation", "Stage": "code-generation", "Fingerprint": "sha256:f1410513b5e05636f3a7700e9ab7ca8ca4fc5744d6cf96d54ffb041d3cca7640", "Exit Code": "0", "Verified": "true"}
+{"Timestamp": "2026-12-14T13:05:10Z", "Event": "UNIT_STARTED", "Stage": "functional-design", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T13:05:16Z", "Event": "UNIT_COMPLETED", "Stage": "functional-design", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T13:05:47Z", "Event": "UNIT_STARTED", "Stage": "nfr-requirements", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T13:05:48Z", "Event": "UNIT_COMPLETED", "Stage": "nfr-requirements", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T13:06:05Z", "Event": "UNIT_STARTED", "Stage": "nfr-design", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T13:06:05Z", "Event": "UNIT_COMPLETED", "Stage": "nfr-design", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T13:06:17Z", "Event": "UNIT_STARTED", "Stage": "infrastructure-design", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T13:06:18Z", "Event": "UNIT_COMPLETED", "Stage": "infrastructure-design", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T13:08:31Z", "Event": "UNIT_STARTED", "Stage": "code-generation", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T13:34:25Z", "Event": "UNIT_COMPLETED", "Stage": "code-generation", "Unit": "u0-foundation"}
+{"Timestamp": "2026-12-14T14:16:49Z", "Event": "CHECKPOINT_VERIFICATION_RECORDED", "Unit": "u0-foundation", "Stage": "code-generation", "Fingerprint": "sha256:fb806b680841211b064fbfd412ca0ed17662a8eaa58734c5876da9c4cb99da83", "Exit Code": "0", "Verified": "true"}
+{"Timestamp": "2026-12-14T14:17:37Z", "Event": "GATE_APPROVED", "Unit": "u0-foundation", "Stage": "code-generation", "Gate Stages": "functional-design, nfr-requirements, nfr-design, infrastructure-design, code-generation", "Checkpoint": "walking-skeleton", "Fingerprint": "sha256:fb806b680841211b064fbfd412ca0ed17662a8eaa58734c5876da9c4cb99da83"}
+{"Timestamp": "2026-12-14T14:29:25Z", "Event": "CHECKPOINT_VERIFICATION_RECORDED", "Unit": "u1-observability", "Stage": "code-generation", "Fingerprint": "sha256:fff9f73cbd089f5f336fb4edfede563b0f5d03ddf8000a000f2c9e501ed7bf0b", "Exit Code": "0", "Verified": "true"}
+{"Timestamp": "2026-12-14T14:30:03Z", "Event": "GATE_APPROVED", "Unit": "u1-observability", "Stage": "code-generation", "Gate Stages": "functional-design, nfr-requirements, nfr-design, infrastructure-design, code-generation", "Checkpoint": "construction-unit", "Fingerprint": "sha256:fff9f73cbd089f5f336fb4edfede563b0f5d03ddf8000a000f2c9e501ed7bf0b"}
+{"Timestamp": "2026-12-14T14:32:22Z", "Event": "UNIT_STARTED", "Stage": "functional-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T14:32:27Z", "Event": "UNIT_COMPLETED", "Stage": "functional-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T14:32:54Z", "Event": "UNIT_STARTED", "Stage": "nfr-requirements", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T14:32:54Z", "Event": "UNIT_COMPLETED", "Stage": "nfr-requirements", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T14:33:14Z", "Event": "UNIT_STARTED", "Stage": "nfr-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T14:33:14Z", "Event": "UNIT_COMPLETED", "Stage": "nfr-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T14:33:27Z", "Event": "UNIT_STARTED", "Stage": "infrastructure-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T14:33:28Z", "Event": "UNIT_COMPLETED", "Stage": "infrastructure-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T15:09:16Z", "Event": "UNIT_STARTED", "Stage": "code-generation", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T15:09:16Z", "Event": "UNIT_COMPLETED", "Stage": "code-generation", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T15:24:27Z", "Event": "UNIT_STARTED", "Stage": "functional-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T15:24:28Z", "Event": "UNIT_COMPLETED", "Stage": "functional-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T15:25:25Z", "Event": "UNIT_STARTED", "Stage": "nfr-requirements", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T15:25:26Z", "Event": "UNIT_COMPLETED", "Stage": "nfr-requirements", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T15:25:58Z", "Event": "UNIT_STARTED", "Stage": "nfr-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T15:25:58Z", "Event": "UNIT_COMPLETED", "Stage": "nfr-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T15:26:21Z", "Event": "UNIT_STARTED", "Stage": "infrastructure-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T15:26:22Z", "Event": "UNIT_COMPLETED", "Stage": "infrastructure-design", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T15:38:29Z", "Event": "UNIT_STARTED", "Stage": "code-generation", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T15:38:29Z", "Event": "UNIT_COMPLETED", "Stage": "code-generation", "Unit": "u2-authentication"}
+{"Timestamp": "2026-12-14T16:46:37Z", "Event": "CHECKPOINT_VERIFICATION_RECORDED", "Unit": "u2-authentication", "Stage": "code-generation", "Fingerprint": "sha256:29a7b953a7b31f9b19308e12f21f3d6892175b4b5d7c0996cbb2eb0777cc13fa", "Exit Code": "0", "Verified": "true"}
+{"Timestamp": "2026-12-14T16:47:34Z", "Event": "GATE_APPROVED", "Unit": "u2-authentication", "Stage": "code-generation", "Gate Stages": "functional-design, nfr-requirements, nfr-design, infrastructure-design, code-generation", "Checkpoint": "construction-unit", "Fingerprint": "sha256:29a7b953a7b31f9b19308e12f21f3d6892175b4b5d7c0996cbb2eb0777cc13fa"}
+{"Timestamp": "2026-12-14T17:07:39Z", "Event": "UNIT_STARTED", "Stage": "functional-design", "Unit": "u3-audit"}
+{"Timestamp": "2026-12-14T17:07:39Z", "Event": "UNIT_COMPLETED", "Stage": "functional-design", "Unit": "u3-audit"}
+{"Timestamp": "2026-12-14T17:42:43Z", "Event": "UNIT_STARTED", "Stage": "nfr-requirements", "Unit": "u3-audit"}
+{"Timestamp": "2026-12-14T17:42:44Z", "Event": "UNIT_COMPLETED", "Stage": "nfr-requirements", "Unit": "u3-audit"}
+{"Timestamp": "2026-12-14T18:08:09Z", "Event": "UNIT_STARTED", "Stage": "nfr-design", "Unit": "u3-audit"}
+{"Timestamp": "2026-12-14T18:08:09Z", "Event": "UNIT_COMPLETED", "Stage": "nfr-design", "Unit": "u3-audit"}
+{"Timestamp": "2026-12-14T18:28:27Z", "Event": "UNIT_STARTED", "Stage": "infrastructure-design", "Unit": "u3-audit"}
+{"Timestamp": "2026-12-14T18:28:27Z", "Event": "UNIT_COMPLETED", "Stage": "infrastructure-design", "Unit": "u3-audit"}
+{"Timestamp": "2026-12-14T19:38:53Z", "Event": "UNIT_STARTED", "Stage": "code-generation", "Unit": "u3-audit"}
+{"Timestamp": "2026-12-14T19:38:53Z", "Event": "UNIT_COMPLETED", "Stage": "code-generation", "Unit": "u3-audit"}
+{"Timestamp": "2026-12-14T19:40:40Z", "Event": "CHECKPOINT_VERIFICATION_RECORDED", "Unit": "u3-audit", "Stage": "code-generation", "Fingerprint": "sha256:187f7d999594aef57a672cc4d68c44f1fd224081083e5952b2faa5d1afc31783", "Exit Code": "0", "Verified": "true"}
+{"Timestamp": "2026-12-14T19:41:20Z", "Event": "GATE_APPROVED", "Unit": "u3-audit", "Stage": "code-generation", "Gate Stages": "functional-design, nfr-requirements, nfr-design, infrastructure-design, code-generation", "Checkpoint": "construction-unit", "Fingerprint": "sha256:187f7d999594aef57a672cc4d68c44f1fd224081083e5952b2faa5d1afc31783"}
+{"Timestamp": "2026-12-14T19:42:36Z", "Event": "UNIT_SKIPPED", "Stage": "functional-design", "Unit": "u4-identity", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:42:49Z", "Event": "UNIT_SKIPPED", "Stage": "nfr-requirements", "Unit": "u4-identity", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:42:52Z", "Event": "UNIT_SKIPPED", "Stage": "nfr-design", "Unit": "u4-identity", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:42:54Z", "Event": "UNIT_SKIPPED", "Stage": "infrastructure-design", "Unit": "u4-identity", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:42:56Z", "Event": "UNIT_SKIPPED", "Stage": "code-generation", "Unit": "u4-identity", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:43:29Z", "Event": "UNIT_SKIPPED", "Stage": "functional-design", "Unit": "u6-approval-chain", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:43:32Z", "Event": "UNIT_SKIPPED", "Stage": "nfr-requirements", "Unit": "u6-approval-chain", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:43:34Z", "Event": "UNIT_SKIPPED", "Stage": "nfr-design", "Unit": "u6-approval-chain", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:43:37Z", "Event": "UNIT_SKIPPED", "Stage": "infrastructure-design", "Unit": "u6-approval-chain", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:43:39Z", "Event": "UNIT_SKIPPED", "Stage": "code-generation", "Unit": "u6-approval-chain", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:43:46Z", "Event": "UNIT_SKIPPED", "Stage": "functional-design", "Unit": "u5-tenancy", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:43:53Z", "Event": "UNIT_SKIPPED", "Stage": "nfr-requirements", "Unit": "u5-tenancy", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:43:55Z", "Event": "UNIT_SKIPPED", "Stage": "nfr-design", "Unit": "u5-tenancy", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:43:58Z", "Event": "UNIT_SKIPPED", "Stage": "infrastructure-design", "Unit": "u5-tenancy", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:44:02Z", "Event": "UNIT_SKIPPED", "Stage": "code-generation", "Unit": "u5-tenancy", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:44:07Z", "Event": "UNIT_SKIPPED", "Stage": "functional-design", "Unit": "u7-expense", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:44:15Z", "Event": "UNIT_SKIPPED", "Stage": "nfr-requirements", "Unit": "u7-expense", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:44:18Z", "Event": "UNIT_SKIPPED", "Stage": "nfr-design", "Unit": "u7-expense", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:44:20Z", "Event": "UNIT_SKIPPED", "Stage": "infrastructure-design", "Unit": "u7-expense", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:44:23Z", "Event": "UNIT_SKIPPED", "Stage": "code-generation", "Unit": "u7-expense", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:44:29Z", "Event": "UNIT_SKIPPED", "Stage": "functional-design", "Unit": "u8-approvals", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:44:38Z", "Event": "UNIT_SKIPPED", "Stage": "nfr-requirements", "Unit": "u8-approvals", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:44:40Z", "Event": "UNIT_SKIPPED", "Stage": "nfr-design", "Unit": "u8-approvals", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:44:43Z", "Event": "UNIT_SKIPPED", "Stage": "infrastructure-design", "Unit": "u8-approvals", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:44:45Z", "Event": "UNIT_SKIPPED", "Stage": "code-generation", "Unit": "u8-approvals", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:44:51Z", "Event": "UNIT_SKIPPED", "Stage": "functional-design", "Unit": "u9-app-shell", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:44:58Z", "Event": "UNIT_SKIPPED", "Stage": "nfr-requirements", "Unit": "u9-app-shell", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:45:01Z", "Event": "UNIT_SKIPPED", "Stage": "nfr-design", "Unit": "u9-app-shell", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:45:03Z", "Event": "UNIT_SKIPPED", "Stage": "infrastructure-design", "Unit": "u9-app-shell", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:45:06Z", "Event": "UNIT_SKIPPED", "Stage": "code-generation", "Unit": "u9-app-shell", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:45:19Z", "Event": "UNIT_SKIPPED", "Stage": "nfr-requirements", "Unit": "u10-packaging", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:45:21Z", "Event": "UNIT_SKIPPED", "Stage": "nfr-design", "Unit": "u10-packaging", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:45:24Z", "Event": "UNIT_SKIPPED", "Stage": "infrastructure-design", "Unit": "u10-packaging", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:45:26Z", "Event": "UNIT_SKIPPED", "Stage": "code-generation", "Unit": "u10-packaging", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}
+{"Timestamp": "2026-12-14T19:48:02Z", "Event": "STAGE_SKIPPED", "Stage": "functional-design", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed", "Skip Kind": "conditional-runtime"}
+{"Timestamp": "2026-12-14T19:48:02Z", "Event": "STAGE_STARTED", "Stage": "nfr-requirements"}
+{"Timestamp": "2026-12-14T19:48:38Z", "Event": "STAGE_SKIPPED", "Stage": "nfr-requirements", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed", "Skip Kind": "conditional-runtime"}
+{"Timestamp": "2026-12-14T19:48:38Z", "Event": "STAGE_STARTED", "Stage": "nfr-design"}
+{"Timestamp": "2026-12-14T19:49:00Z", "Event": "STAGE_SKIPPED", "Stage": "nfr-design", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed", "Skip Kind": "conditional-runtime"}
+{"Timestamp": "2026-12-14T19:49:00Z", "Event": "STAGE_STARTED", "Stage": "infrastructure-design"}
+{"Timestamp": "2026-12-14T19:49:16Z", "Event": "STAGE_SKIPPED", "Stage": "infrastructure-design", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed", "Skip Kind": "conditional-runtime"}
+{"Timestamp": "2026-12-14T19:49:16Z", "Event": "STAGE_STARTED", "Stage": "code-generation"}
+{"Timestamp": "2026-12-14T19:49:39Z", "Event": "STAGE_SKIPPED", "Stage": "code-generation", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed", "Skip Kind": "conditional-runtime"}
+{"Timestamp": "2026-12-14T19:49:39Z", "Event": "PHASE_COMPLETED", "From phase": "construction", "To phase": "(end)", "Stages completed": "18"}
+{"Timestamp": "2026-12-14T19:49:39Z", "Event": "PHASE_VERIFIED", "Phase boundary": "construction \u2192 end"}
+{"Timestamp": "2026-12-14T19:49:39Z", "Event": "WORKFLOW_COMPLETED", "Details": "Scope: enterprise, final stage code-generation skipped", "Reason": "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed"}

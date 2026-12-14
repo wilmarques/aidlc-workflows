@@ -1,0 +1,40 @@
+{
+  "ok": false,
+  "out": "<project>/aidlc/diagnostics/issue-reports/20261214-195100",
+  "safe": "<project>/aidlc/diagnostics/issue-reports/20261214-195100/safe.json",
+  "local": "<project>/aidlc/diagnostics/issue-reports/20261214-195100/local",
+  "window": {
+    "since": "2026-12-14T00:23:51.000Z",
+    "until": "2026-12-14T19:50:00.000Z",
+    "lastAidlcActivity": "2026-12-14T19:49:39.000Z",
+    "notes": []
+  },
+  "found": {
+    "aidlcWords": 19003,
+    "auditRows": 3084,
+    "events": 0,
+    "hookDrops": 705,
+    "toolsUsed": [],
+    "versionsMissing": [],
+    "transcripts": [],
+    "doctorFindings": 74
+  },
+  "safeJsonHits": [
+    {
+      "field": "safe.audit.rows[117].fields[2]",
+      "reason": "not what this field's rule writes (replace it with <redacted>)"
+    },
+    {
+      "field": "safe.audit.rows[527].fields[2]",
+      "reason": "not what this field's rule writes (replace it with <redacted>)"
+    },
+    {
+      "field": "safe.audit.rows[646].fields[2]",
+      "reason": "not what this field's rule writes (replace it with <redacted>)"
+    },
+    {
+      "field": "safe.audit.rows[1826].fields[2]",
+      "reason": "not what this field's rule writes (replace it with <redacted>)"
+    }
+  ]
+}

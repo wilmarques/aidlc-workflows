@@ -1,0 +1,191 @@
+cd <project> && aidlc engine orchestrate next 2>&1 | tail -20
+
+cd <project> && aidlc engine orchestrate report --help 2>&1 | tail -40
+
+cd <project> && aidlc engine orchestrate report --stage code-generation --unit u3-audit --result complete 2>&1 | tail -30
+
+cd <project> && aidlc engine orchestrate next 2>&1 | tail -c 2000
+
+cd <project> && aidlc engine orchestrate report --stage code-generation --unit u3-audit --result complete 2>&1 | tail -15
+
+cd <project> && aidlc engine orchestrate next 2>&1 | tail -c 2000
+
+cd <project> && aidlc engine orchestrate next 2>&1 | python3 -c "import sys,json; d=json.loads(sys.stdin.read()); print(json.dumps({k:v for k,v in d.items() if k not in ('rules_content','consumes','produces','rules_in_context')}, indent=1))" 2>&1 | tail -30
+
+cd <project> && aidlc engine bolt checkpoint --help 2>&1 | tail -20; echo ---; aidlc engine testing-posture verify --help 2>&1 | tail -20
+
+cd <project> && aidlc engine bolt checkpoint --unit u3-audit --action status 2>&1 | tail -25
+
+cd <project> && aidlc engine bolt checkpoint --unit u3-audit --action verify 2>&1 | tail -25
+
+cd <project> && aidlc engine bolt checkpoint --unit u3-audit --action ask 2>&1 | tail -30
+
+cd <project> && aidlc engine bolt checkpoint --unit u3-audit --action ask 2>&1 | python3 -c "import sys,json; d=json.loads(sys.stdin.read()); print(json.dumps({k:v for k,v in d.items() if k not in ('stages','run_floors','verification')}, indent=1))"
+
+aidlc engine bolt checkpoint --unit u3-audit --action ask
+
+aidlc engine bolt checkpoint --unit u3-audit --action approve --user-input "Approve u3-audit and carry the six nonblocking findings" --message a4ea0f99
+
+cd <project> && aidlc engine state skip --help 2>&1 | tail -20; echo ===; aidlc engine state complete-workflow --help 2>&1 | tail -20
+
+cd <project> && aidlc engine orchestrate report --help 2>&1 | tail -20
+
+cd <project> && aidlc engine orchestrate report --stage functional-design --unit u4-identity --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907 2>&1 | tail -15
+
+cd <project> && aidlc engine orchestrate report --stage nfr-requirements --unit u4-identity --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage nfr-design --unit u4-identity --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage infrastructure-design --unit u4-identity --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage code-generation --unit u4-identity --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage functional-design --unit u5-tenancy --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage nfr-requirements --unit u5-tenancy --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage nfr-design --unit u5-tenancy --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage infrastructure-design --unit u5-tenancy --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage code-generation --unit u5-tenancy --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage functional-design --unit u6-approval-chain --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage nfr-requirements --unit u6-approval-chain --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage nfr-design --unit u6-approval-chain --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage infrastructure-design --unit u6-approval-chain --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage code-generation --unit u6-approval-chain --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage functional-design --unit u5-tenancy --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage nfr-requirements --unit u5-tenancy --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage nfr-design --unit u5-tenancy --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage infrastructure-design --unit u5-tenancy --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage code-generation --unit u5-tenancy --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage functional-design --unit u7-expense --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage nfr-requirements --unit u7-expense --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage nfr-design --unit u7-expense --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage infrastructure-design --unit u7-expense --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage code-generation --unit u7-expense --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage functional-design --unit u8-approvals --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage nfr-requirements --unit u8-approvals --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage nfr-design --unit u8-approvals --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage infrastructure-design --unit u8-approvals --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage code-generation --unit u8-approvals --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage functional-design --unit u9-app-shell --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage nfr-requirements --unit u9-app-shell --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage nfr-design --unit u9-app-shell --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage infrastructure-design --unit u9-app-shell --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage code-generation --unit u9-app-shell --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage functional-design --unit u10-packaging --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage nfr-requirements --unit u10-packaging --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage nfr-design --unit u10-packaging --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage infrastructure-design --unit u10-packaging --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage code-generation --unit u10-packaging --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate report --stage build-and-test --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate next --skip build-and-test --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907 2>&1 | tail -c 800
+
+cd <project> && aidlc engine orchestrate next --skip build-and-test 2>&1 | tail -c 800
+
+cd <project> && aidlc engine recompose --skip build-and-test --reason "the person asked to skip it" 2>&1 | tail -5
+
+cd <project> && aidlc engine orchestrate next --skip ci-pipeline 2>&1 | tail -c 800
+
+cd <project> && aidlc engine recompose --skip ci-pipeline --reason "the person asked to skip it" 2>&1 | tail -5
+
+cd <project> && aidlc engine orchestrate next --skip deployment-pipeline 2>&1 | tail -c 800
+
+cd <project> && aidlc engine recompose --skip deployment-pipeline --reason "the person asked to skip it" 2>&1 | tail -5
+
+cd <project> && aidlc engine orchestrate next --skip environment-provisioning 2>&1 | tail -c 800
+
+cd <project> && aidlc engine recompose --skip environment-provisioning --reason "the person asked to skip it" 2>&1 | tail -5
+
+cd <project> && aidlc engine orchestrate next --skip deployment-execution 2>&1 | tail -c 800
+
+cd <project> && aidlc engine recompose --skip deployment-execution --reason "the person asked to skip it" 2>&1 | tail -5
+
+cd <project> && aidlc engine orchestrate next --skip observability-setup 2>&1 | tail -c 800
+
+cd <project> && aidlc engine recompose --skip observability-setup --reason "the person asked to skip it" 2>&1 | tail -5
+
+cd <project> && aidlc engine orchestrate next --skip incident-response 2>&1 | tail -c 800
+
+cd <project> && aidlc engine recompose --skip incident-response --reason "the person asked to skip it" 2>&1 | tail -5
+
+cd <project> && aidlc engine orchestrate next --skip performance-validation 2>&1 | tail -c 800
+
+cd <project> && aidlc engine recompose --skip performance-validation --reason "the person asked to skip it" 2>&1 | tail -5
+
+cd <project> && aidlc engine orchestrate next --skip feedback-optimization 2>&1 | tail -c 800
+
+cd <project> && aidlc engine recompose --skip feedback-optimization --reason "the person asked to skip it" 2>&1 | tail -5
+
+cd <project> && aidlc engine orchestrate next 2>&1 | tail -c 1500
+
+cd <project> && aidlc engine orchestrate next 2>&1 | python3 -c "import sys,json; d=json.loads(sys.stdin.read()); print(json.dumps({k:d.get(k) for k in ('kind','stage','phase','unit','units','narration','agent_note','next','mode','gate')}, indent=1))"
+
+cd <project> && aidlc engine orchestrate report --stage functional-design --unit u10-packaging --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907
+
+cd <project> && aidlc engine orchestrate next --skip functional-design 2>&1 | tail -c 800
+
+cd <project> && aidlc engine orchestrate report --stage functional-design --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907 2>&1 | tail -8
+
+cd <project> && aidlc engine orchestrate next 2>&1 | python3 -c "import sys,json; d=json.loads(sys.stdin.read()); print(json.dumps({k:d.get(k) for k in ('kind','stage','phase','unit','narration','agent_note','next','mode','gate','message','reason')}, indent=1))"
+
+cd <project> && aidlc engine orchestrate next --skip nfr-requirements 2>&1 | tail -c 800
+
+cd <project> && aidlc engine orchestrate report --stage nfr-requirements --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907 2>&1 | tail -8
+
+cd <project> && aidlc engine orchestrate next 2>&1 | python3 -c "import sys,json; d=json.loads(sys.stdin.read()); print(json.dumps({k:d.get(k) for k in ('kind','stage','phase','unit','narration','agent_note','next','mode','gate','message','reason')}, indent=1))"
+
+cd <project> && aidlc engine orchestrate next --skip nfr-design 2>&1 | tail -c 400
+
+cd <project> && aidlc engine orchestrate report --stage nfr-design --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907 2>&1 | tail -8
+
+cd <project> && aidlc engine orchestrate next 2>&1 | python3 -c "import sys,json; d=json.loads(sys.stdin.read()); print(json.dumps({k:d.get(k) for k in ('kind','stage','phase','unit','narration','agent_note','next','mode','gate','message','reason')}, indent=1))"
+
+cd <project> && aidlc engine orchestrate next --skip infrastructure-design 2>&1 | tail -c 400
+
+cd <project> && aidlc engine orchestrate report --stage infrastructure-design --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907 2>&1 | tail -8
+
+cd <project> && aidlc engine orchestrate next 2>&1 | python3 -c "import sys,json; d=json.loads(sys.stdin.read()); print(json.dumps({k:d.get(k) for k in ('kind','stage','phase','unit','narration','agent_note','next','mode','gate','message','reason')}, indent=1))"
+
+cd <project> && aidlc engine orchestrate next 2>&1 | tail -c 1500
+
+cd <project> && aidlc engine orchestrate next --skip code-generation 2>&1 | tail -c 500
+
+cd <project> && aidlc engine orchestrate report --stage code-generation --result skipped --reason "the person asked to skip it: Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" --message dea00907 2>&1 | tail -8
+
+cd <project> && aidlc engine orchestrate next 2>&1 | tail -c 1500
+
+cd <project> && aidlc engine intent list 2>&1 | tail -15
