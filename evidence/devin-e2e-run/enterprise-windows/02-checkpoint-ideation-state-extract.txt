@@ -1,0 +1,18 @@
+=== Source: 02-checkpoint-ideation-state.md (selected lines from captured aidlc-state.md; original not tracked) ===
+
+- **Scope**: enterprise
+- **Total Stages**: 32
+- **Completed**: 10
+- **In Progress**: practices-discovery
+- **Initialization**: Verified
+- **Ideation**: Verified
+- **Inception**: Active
+- **Construction**: Pending
+- **Operation**: Pending
+- [ ] code-generation — EXECUTE
+- **Current Stage**: practices-discovery
+- **Next Stage**: requirements-analysis
+- **Status**: Running
+- **Last Updated**: 2026-12-14T01:04:50Z
+- **Last Completed Stage**: approval-handoff
+- **Next Action**: Execute Practices Discovery

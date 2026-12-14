@@ -1,6 +1,6 @@
 # 04 — `--export` coverage
 
-One Devin session, `rune-chair`, three CLI processes. Each process was started with `--export <abs path>` and `AIDLC_DEVIN_USAGE=1`; each export was written when its process exited (`rc=0` each time). All three are under 5 MB and kept redacted in `exports/`. SHA-256 below is of the **unredacted** file on the run host; `MANIFEST.sha256` covers the redacted copies.
+One Devin session, `rune-chair`, three CLI processes. Each process was started with `--export <abs path>` and `AIDLC_DEVIN_USAGE=1`; each export was written when its process exited (`rc=0` each time). The names below identify the now-untracked exports, and the SHA-256 values are of the **unredacted** run-host files. [ORIGINALS.sha256](ORIGINALS.sha256) separately records the previously tracked redacted copies.
 
 | # | File | Process | Wall clock (UTC) | Covers | Steps (export metadata) | Size | SHA-256 (raw) |
 |---|---|---|---|---|---|---|---|
@@ -13,4 +13,8 @@ Checkpoints (`15-checkpoints.md`) were taken at Ideation end, Inception end, and
 Limits:
 
 - Export metadata token totals (e.g. 03: 15,166,188 prompt / 52,308 completion) differ from `sessions.db` totals (`05-usage-tokens.txt`). The export metadata appears to count only the parent chain's retained turns; `sessions.db` counts every assistant call including subagents. (Inference.)
-- The audit recorded 25 `SESSION_COMPACTED` events. Some steps that the audit shows inside process 03 (for example the 18:44Z `aidlc engine state complete-workflow --help` refusal) do not appear verbatim in `03-proc3.md`, which fits the CLI exporting the compacted conversation. Use the audit (`08-audit-extract.txt`) as the authoritative step record. (Inference.)
+- The audit recorded 25 `SESSION_COMPACTED` events. Some steps that the audit shows inside process 03 (for example the 18:44Z `aidlc engine state complete-workflow --help` refusal) do not appear verbatim in that export, which fits the CLI exporting the compacted conversation. Use the audit (`08-audit-extract.txt`) as the authoritative step record. (Inference.)
+
+## Cited extract: issue-report privacy check
+
+Process 03, step 156: “the report contains AI-DLC's records but not the Devin transcript.” Step 157 records a successful cover and a failing privacy check (`"ok": false`). Steps 158–159 show the conductor inspecting the audit-field shape and then cleaning fields in `safe.json`. Step 160 records the repeated check as `"ok": true, "hits": []`. See the [retained cover](11-issue-report-cover.md).

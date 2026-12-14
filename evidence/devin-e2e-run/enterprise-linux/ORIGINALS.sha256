@@ -1,0 +1,6 @@
+# Not tracked: SHA-256 of the prior PR capture (after any existing redactions and LF normalization).
+# These paths are not inputs to MANIFEST.sha256 or sha256sum -c in this checkout.
+# 4848 bytes
+62e2ce60fade6136e9033f9e58cbfff09fcbccd3b83d32d7aa95894e0aa196d4  04-final-state.md
+# 2024587 bytes
+0cb036b0b669b6e81d70a090d5ac761198eb85c0955f1449d2bfca4be1078ae0  11-issue-safe.json

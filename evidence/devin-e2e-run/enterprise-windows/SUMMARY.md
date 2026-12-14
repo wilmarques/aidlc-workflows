@@ -19,6 +19,7 @@
   - **Operation:** 0/7 (skipped per user instruction)
 - **Generated Project Tests (`09-pytest-final.txt`):** **510 passed, 0 failed**, **94.35% coverage** (floor 80%) against real PostgreSQL 16 + Alembic migrations `0001 -> 0002 -> 0003`
 - **Doctor (`07-doctor-final.txt`):** Run at end of session
+- **Issue report:** [Collection metadata and counts](08-issue-report-extract.txt) are retained; the full bundle is not tracked.
 - **Exports (`10-export-inventory.txt`):** 103 numbered CLI exports (`export-01.md`–`export-103.md`)
 
 ## Token & ACU Totals (`06-sessions-db-usage.json`)

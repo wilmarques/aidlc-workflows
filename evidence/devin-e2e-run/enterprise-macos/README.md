@@ -62,7 +62,7 @@ AIDLC_DEVIN_USAGE=1 aidlc --status
 | `05-usage-tokens.txt` | Final `sessions.db` totals per model (deduplicated) |
 | `06-acu-credit.json` | `total_acu_cost` / `total_credit_cost` |
 | `07-closeout-commands.md` | The user's close-out directive: exact commands, refusals (verbatim) and what the engine recorded |
-| `08-state-final.md` | Final `aidlc-state.md` |
+| `08-state-final-extract.txt` | Selected lines from the final `aidlc-state.md` |
 | `08-audit-extract.txt` | Audit event counts, close-out entries in full, errors and blocks grouped |
 | `09-status-shell.txt` / `09-status-cli.txt` | Final `/aidlc --status` from the shell (usage env on) and as rendered in the CLI |
 | `10-doctor.txt` | Final `aidlc doctor` |
@@ -71,9 +71,9 @@ AIDLC_DEVIN_USAGE=1 aidlc --status
 | `13-defects.md` | Harness defects with evidence |
 | `14-verdict.md` | Verdict table |
 | `15-checkpoints.md` | Per-checkpoint token, ACU and credit totals |
-| `exports/0N-procN.md` | The three CLI exports (redacted, each < 1 MB) |
+| `ORIGINALS.sha256` | Checksums of the removed state snapshot and three previously tracked CLI export copies |
 | `MANIFEST.sha256` | SHA-256 of every other file in this directory |
 
 ## Not retained in the tree
 
-The scratch project, the full audit shard (31k lines), the checkpoint tarballs, `sessions.db`, the issue-report `safe.json` (1.98 MB) and the tmux pane captures all stay on the run host.
+The scratch project, the full audit shard (31k lines), the final state snapshot, the checkpoint tarballs, `sessions.db`, the issue-report `safe.json` (1.98 MB), the three full CLI exports and the tmux pane captures are not tracked here.

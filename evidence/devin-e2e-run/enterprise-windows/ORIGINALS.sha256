@@ -1,0 +1,10 @@
+# Not tracked: SHA-256 of the prior PR capture (after any existing redactions and LF normalization).
+# These paths are not inputs to MANIFEST.sha256 or sha256sum -c in this checkout.
+# 4569 bytes
+a8dfdbe88868a05ddee8c48650b237de505a72b15ae8104a9c8a4c54843e6976  02-checkpoint-ideation-state.md
+# 4578 bytes
+a92b5beb97175031e0c28215aec45587b11dde50eaa1e51a9f3c5fb575cff4e5  03-checkpoint-inception-state.md
+# 4900 bytes
+8f4eeb2cc93d07d40d093296506b8ecfe931ca043518804ee04e70f2393707d6  04-checkpoint-construction-stop-state.md
+# 1464977 bytes
+e328aec100fe5f558beb24398730bd6a1ef4170a08a28500f96ed0221e9b9e11  08-issue-report-safe.json

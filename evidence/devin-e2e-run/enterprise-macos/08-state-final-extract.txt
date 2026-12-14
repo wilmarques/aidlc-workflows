@@ -1,0 +1,19 @@
+=== Source: 08-state-final.md (selected lines from captured aidlc-state.md; original not tracked) ===
+
+- **Scope**: enterprise
+- **Stages to Skip**: 2.1 (reverse-engineering — greenfield), 3.5 (code-generation)
+- **Total Stages**: 31
+- **Completed**: 21
+- **In Progress**: none
+- **Initialization**: Verified
+- **Ideation**: Verified
+- **Inception**: Verified
+- **Construction**: Verified
+- **Operation**: Verified
+- [ ] code-generation — SKIP
+- **Current Stage**: feedback-optimization
+- **Next Stage**: none
+- **Status**: Completed
+- **Last Updated**: 2026-12-14T20:09:17Z
+- **Last Completed Stage**: build-and-test
+- **Next Action**: Workflow complete

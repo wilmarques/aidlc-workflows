@@ -77,4 +77,4 @@ What the engine recorded:
 20:09:17Z WORKFLOW_COMPLETED  Scope: enterprise  Details: Scope: enterprise, final stage feedback-optimization skipped
 ```
 
-State afterwards (`08-state-final.md`): `Status: Completed`, `Next Stage: none`, `Last Completed Stage: build-and-test`, `Next Action: Workflow complete`. `/aidlc --status` (`09-status-shell.txt`): "Status: Completed (Feedback & Optimization skipped)", "Completion: 18/18 stages (100%)".
+State afterwards (`08-state-final-extract.txt`): `Status: Completed`, `Next Stage: none`, `Last Completed Stage: build-and-test`, `Next Action: Workflow complete`. `/aidlc --status` (`09-status-shell.txt`): "Status: Completed (Feedback & Optimization skipped)", "Completion: 18/18 stages (100%)".

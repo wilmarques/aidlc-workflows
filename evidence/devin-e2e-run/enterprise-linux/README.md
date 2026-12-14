@@ -15,12 +15,13 @@ This live run used the Enterprise intent to build a multi-tenant FastAPI expense
 | Files | Contents |
 | --- | --- |
 | `01-*` to `03-*` | Checkpoint status and SQLite token/ACU/credit captures |
-| `04-*` to `06-*` | Final state, intent registry, Doctor, pytest and quality checks |
+| `04-*` to `06-*` | Final state extract, intent registry, Doctor, pytest and quality checks |
 | `07-*`, `08-*` | 124 attended turn replies and sizes/stage coverage for all 125 exports |
 | `09-*`, `10-*` | Live status and phase observations |
-| `11-*` | Issue collection/check output, validated safe JSON bundle, and generated cover |
+| `11-*` | Issue collection/check output and the generated cover describing the untracked safe JSON bundle |
 | `12-*` to `16-*` | Selected audit fields, original export hashes, actual completion commands/refusals, terminal export excerpt and stage timings |
 | `MANIFEST.sha256` | Checksums for this folder's published files |
+| `ORIGINALS.sha256` | Checksums of the removed state snapshot and issue-report bundle (not tracked) |
 
 The raw recordings and phase snapshots remain local in the sibling capture directory; the final snapshot includes the full audit, raw final export and command captures. The report uses excerpts and hashes rather than publishing 67.8 MB of raw CLI traces, which can contain local paths, scratch connection details, and tool payloads. The live screenshot also remains local because it was captured full-screen without path redaction. Shared captures redact personal paths; the command transcripts preserve engine arguments and order.
 

@@ -1,0 +1,19 @@
+=== Source: 04-final-state.md (selected lines from captured aidlc-state.md; original not tracked) ===
+
+- **Scope**: enterprise
+- **Stages to Skip**: 2.1 (reverse-engineering — greenfield), 3.6 (build-and-test), 3.7 (ci-pipeline), 4.1 (deployment-pipeline), 4.2 (environment-provisioning), 4.3 (deployment-execution), 4.4 (observability-setup), 4.5 (incident-response), 4.6 (performance-validation), 4.7 (feedback-optimization)
+- **Total Stages**: 23
+- **Completed**: 18
+- **In Progress**: none
+- **Initialization**: Verified
+- **Ideation**: Verified
+- **Inception**: Verified
+- **Construction**: Verified
+- **Operation**: Skipped
+- [S] code-generation — EXECUTE
+- **Current Stage**: code-generation
+- **Next Stage**: none
+- **Status**: Completed
+- **Last Updated**: 2026-12-14T19:49:39Z
+- **Last Completed Stage**: delivery-planning
+- **Next Action**: Workflow complete

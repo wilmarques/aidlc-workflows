@@ -1,0 +1,13 @@
+=== Source: 08-issue-report-safe.json (selected fields and counts; original not tracked) ===
+
+Schema: 2
+Generated: 2026-12-14T20:23:29.987Z
+Collection window: 2026-12-07T18:20:03.000Z to 2026-12-14T20:23:26.979Z
+Last AI-DLC activity in bundle: 2026-12-14T20:20:03.000Z
+Audit rows: 2303
+Intents: 1
+Doctor findings: 72
+Hook drops: 18
+Transcripts: 0
+
+Known gap: Devin transcripts are not collected; this report can include AI-DLC records from Devin, not its chat log.
