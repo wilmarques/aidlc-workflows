@@ -1,0 +1,10 @@
+{
+  "source": "sessions.db sessions.metadata (read-only, mode=ro), captured 2026-12-14T20:15Z after the final CLI exit",
+  "session_id": "rune-chair",
+  "model": "swe-2-max-priority",
+  "created_utc": "2026-12-14 00:26:10",
+  "last_activity_utc": "2026-12-14 20:14:52",
+  "total_acu_cost": 0.0,
+  "total_credit_cost": 0,
+  "note": "The CLI recorded 0 ACU and 0 credit for the whole run although a paid model tier was used for ~3,983 calls; cost was not observable from sessions.db on this host. /aidlc --status from the shell prints 'Devin session usage unavailable ... ACU usage unavailable' (expected outside the conversation); inside the CLI the conductor summarised status and did not surface a usage block."
+}

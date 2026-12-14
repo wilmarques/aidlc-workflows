@@ -1,0 +1,21 @@
+AI-DLC doctor
+
+Machine
+  warn  Devin Desktop installation: not found (checked OS-appropriate application paths; CLI-only use remains supported)
+        fix: Install Devin Desktop if this project is intended for Desktop use; CLI-only Devin projects can ignore this warning.
+  ok    13 checks passed
+
+Project (.devin, Devin CLI)
+  warn  Hook failures, the latest within the last day: reviewer-scope x516 (last 2026-12-14T16:53:01Z), top reasons: 500x "reviewer dispatch record is malformed; enforcement skipped", 14x "refused a reviewer dispatch while background subagents are pending", 2x "refused a background reviewer dispatch (unattributable)"; log-subagent x6 (last 2026-12-14T08:52:24Z), top reasons: 6x "unclassified read_subagent output"
+        fix: a hook hit a failure it could not report at the time and carried on. Read <project>/aidlc/spaces/default/intents/261214-expense-approval-api/.aidlc-engine/hooks-health/reviewer-scope.drops, <project>/aidlc/spaces/default/intents/261214-expense-approval-api/.aidlc-engine/hooks-health/log-subagent.drops for every line and fix the cause; this warning clears 24 hours after the latest failure, or when you delete the files
+  warn  Workspace records: 290 uncommitted change(s) under aidlc/ (advisory - the shared records travel by git; commit & push so teammates get them: `git add aidlc/`, `git commit`, `git push`)
+        fix: add --verbose to see the details, correct the named condition, then run doctor again
+  ok    47 checks passed
+
+Framework integrity
+  ok    all 12 checks passed
+
+0 problems, 3 warnings.
+Warnings are advisory - if everything works, ignore them.
+Add --verbose to see every check.
+rc=0

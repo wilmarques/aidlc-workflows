@@ -1,0 +1,22 @@
+# 00-environment (captured 2026-12-14T18:57:50Z)
+ProductName:		macOS
+ProductVersion:		26.6.2
+BuildVersion:		25G83
+Darwin <host> 25.6.0 Darwin Kernel Version 25.6.0: Fri Jul 31 19:16:43 PDT 2026; root:xnu-12377.161.14~5/RELEASE_ARM64_VMAPPLE arm64
+devin: devin 3000.17.16 (fd34b432f577)
+bun: 1.4.4
+aidlc: aidlc 2.12.0 (runtime 2.12.0)
+python3.12: Python 3.12.16
+system python3: Python 3.9.6
+postgres: postgres (PostgreSQL) 16.16 (Homebrew)
+git: git version 2.50.1 (Apple Git-155)
+source branch/commit: feat/devin-harness 63479281e2cf66361e3d2135dd250cd901461783
+model id: swe-2-max-priority (export label 'SWE-2 Max Priority')
+install channel: native (bun scripts/package.ts; bun scripts/build-binaries.ts --target native; bun scripts/package-release.ts; scripts/install.sh offline from release dir, AIDLC_GH_BIN=/usr/bin/false -> SHA-256 fallback)
+devin session id: rune-chair (one session, three CLI processes)
+scratch project: <project> (git init, outside the source repo; one commit "Install AI-DLC for Devin CLI")
+harness config: aidlc config --harness devin --yes
+run window (audit): WORKFLOW_STARTED 2026-12-14T00:26:55Z -> WORKFLOW_COMPLETED 2026-12-14T20:09:17Z (19h42m22s)
+CLI window: first prompt typed 2026-12-14T00:26:08Z; /exit 2026-12-14T20:15Z (rc=0)
+env for CLI processes: AIDLC_DEVIN_USAGE=1
+local postgres for integration tier: Homebrew postgresql@16 on /tmp:5432 (Docker/colima unusable on this VM: no nested virtualization)

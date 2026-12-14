@@ -1,0 +1,594 @@
+# 08 — Audit extract (single per-clone shard; read-only)
+
+Total entries: 2967
+
+## Event counts
+   548 SENSOR_FIRED
+   487 ARTIFACT_UPDATED
+   485 SENSOR_PASSED
+   249 ARTIFACT_CREATED
+   169 QUESTION_REPLIED
+   130 SUBAGENT_DISPATCHED
+   107 HUMAN_TURN
+   103 SUBAGENT_COMPLETED
+    98 ERROR_LOGGED
+    68 REVIEW_REQUESTED
+    64 DECISION_RECORDED
+    61 SENSOR_FAILED
+    35 REVIEW_COMPLETED
+    32 QUESTION_ANSWERED
+    32 PLAN_APPROVAL_BLOCKED
+    31 STAGE_STARTED
+    25 SUMMARY_CONFIRMATION_RECORDED
+    25 SESSION_COMPACTED
+    23 GATE_APPROVED
+    21 STAGE_COMPLETED
+    19 STAGE_AWAITING_APPROVAL
+    19 UNIT_STARTED
+    19 UNIT_COMPLETED
+    12 UNIT_SKIPPED
+    11 MEMORY_EMPTY
+    11 REVIEWER_SCOPE_BLOCKED
+    10 STAGE_SKIPPED
+     9 QUESTION_ASKED
+     7 REVIEW_FREEZE_BLOCKED
+     5 PHASE_STARTED
+     5 PHASE_COMPLETED
+     5 PHASE_VERIFIED
+     5 PLAN_APPROVAL_RECORDED
+     5 CHECKPOINT_VERIFICATION_RECORDED
+     3 SYSTEM_INSTALL_REQUESTED
+     3 SYSTEM_INSTALL_ALLOWED
+     2 SESSION_ENDED
+     2 SESSION_RESUMED
+     2 SENSOR_COULD_NOT_RUN
+     2 SYSTEM_INSTALL_BLOCKED
+     2 GUARDRAIL_LOADED
+     2 HEALTH_CHECKED
+     1 WORKFLOW_STARTED
+     1 WORKSPACE_SCAFFOLDED
+     1 WORKSPACE_SCANNED
+     1 WORKSPACE_INITIALISED
+     1 PRACTICES_DISCOVERED
+     1 PRACTICES_AFFIRMED
+     1 GATE_REJECTED
+     1 STAGE_REVISING
+     1 UNIT_OWNERSHIP_SET
+     1 VERIFICATION_COMMAND_RECORDED
+     1 RULE_LEARNED
+     1 AUTONOMY_MODE_SET
+     1 RECOMPOSED
+     1 WORKFLOW_COMPLETED
+
+## Lifecycle entries in full from the u3 unit-end gate to WORKFLOW_COMPLETED (dispositions JSON truncated to 600 chars)
+
+## Gate Approved
+**Timestamp**: 2026-12-14T19:46:19Z
+**Event**: GATE_APPROVED
+**Unit**: u3-identity-access
+**Stage**: code-generation
+**Stages**: functional-design, nfr-requirements, nfr-design, infrastructure-design, code-generation
+**Gate Stages**: functional-design, nfr-requirements, nfr-design, infrastructure-design, code-generation
+**Gate Scope**: unit-end
+**Checkpoint**: construction-unit
+**Fingerprint**: sha256:51e5294d1ecee34768fdeac357693acf585a4eca8355e718637f2dad371ab212
+**Run floor**: WORKFLOW_STARTED:2026-12-14T00:26:55Z#1
+**Run floors**: {"functional-design":"WORKFLOW_STARTED:2026-12-14T00:26:55Z#1","nfr-requirements":"WORKFLOW_STARTED:2026-12-14T00:26:55Z#1","nfr-design":"WORKFLOW_STARTED:2026-12-14T00:26:55Z#1","infrastructure-design":"WORKFLOW_STARTED:2026-12-14T00:26:55Z#1","code-generation":"WORKFLOW_STARTED:2026-12-14T00:26:55Z#1"}
+**Verification Command SHA-256**: e003d82da3c5f75905a0d2929b15b5f130571c11cdaa050830d2451ed64dbbc0
+**Verification Id**: e5836c20-c543-44a8-ab58-e312412cb620
+**Approved Evidence**: {"functional-design":["sha256:0f9a31a9c36fb8a0fee13ab9bca1a96e0e04d4d9b23babedf300b90657f5c38b",null],"nfr-requirements":["sha256:55624e860397dcd9463cd4c4f0fa7efca181eb61f376355f89b611f449bbace5",null],"nfr-design":["sha256:81e2f1b976f7217bdee0ec349c21a79c41a98cf8fc53c63ac63784609cd4ec73",null],"infrastructure-design":["sha256:c9fefcd2880e0f4263fb220177e97d13a88bd5ba1a9659c45d1e541b36bbb43c",null],"code-generation":["sha256:f97ea06bdbb5c0666d1350fb44835b0133012a0db62172ca7f1dba7128cab262","sha256:998905340b5e9a1135be0f84361d83bfa534108157aba9170a12f8f8b965d442"]}
+**Autonomous**: true
+**Review Finding Dispositions**: {"version":1,"dispositions":[{"artifact":"aidlc/spaces/default/intents/261214-expense-approval-api/construction/u3-identity-access/code-generation/code-generation-plan.md","id":"R-01","fingerprint":"sha256:cc5386844349595b4b4d2ae0489720bfa7e0cc0734896ade360fa1146993d562","status":"Approved autonomously","decided_at_severity":"Major","reviewed_record":{"path":".aidlc-engine/reviews/code-generation/units/u3-identity-access/ab0186e8afd22948/1.json","digest":"sha256:532f03d6a1091e4f3fbe7fdf9922d5ca61a4d016b7a9c456eab465689d7e1e12"}},{"artifact":"aidlc/spaces/default/intents/261214-expense-approval…
+
+---
+
+## Unit Skipped
+**Timestamp**: 2026-12-14T19:46:56Z
+**Event**: UNIT_SKIPPED
+**Stage**: functional-design
+**Unit**: u4-approval-workflow
+**Reason**: Product owner directive (message f2f86ea0): "Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" — u3 finished through Code Generation approval; u4/u5/u6 and the Operation phase are skipped by owner request.
+**Run floor**: WORKFLOW_STARTED:2026-12-14T00:26:55Z#1
+
+---
+
+## Unit Skipped
+**Timestamp**: 2026-12-14T19:47:40Z
+**Event**: UNIT_SKIPPED
+**Stage**: nfr-requirements
+**Unit**: u4-approval-workflow
+**Reason**: Product owner directive (message f2f86ea0): "Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" — u3 finished through Code Generation approval; u4/u5/u6 and the Operation phase are skipped by owner request.
+**Run floor**: WORKFLOW_STARTED:2026-12-14T00:26:55Z#1
+
+---
+
+## Unit Skipped
+**Timestamp**: 2026-12-14T19:47:55Z
+**Event**: UNIT_SKIPPED
+**Stage**: nfr-design
+**Unit**: u4-approval-workflow
+**Reason**: Product owner directive (message f2f86ea0): "Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" — u3 finished through Code Generation approval; u4/u5/u6 and the Operation phase are skipped by owner request.
+**Run floor**: WORKFLOW_STARTED:2026-12-14T00:26:55Z#1
+
+---
+
+## Unit Skipped
+**Timestamp**: 2026-12-14T19:48:00Z
+**Event**: UNIT_SKIPPED
+**Stage**: infrastructure-design
+**Unit**: u4-approval-workflow
+**Reason**: Product owner directive (message f2f86ea0): "Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" — u3 finished through Code Generation approval; u4/u5/u6 and the Operation phase are skipped by owner request.
+**Run floor**: WORKFLOW_STARTED:2026-12-14T00:26:55Z#1
+
+---
+
+## Plan Recomposed
+**Timestamp**: 2026-12-14T19:48:28Z
+**Event**: RECOMPOSED
+**Scope**: enterprise
+**Stages skipped**: code-generation
+**Stages added**: none
+**Stages in Scope**: 31
+**Reason**: the person asked to skip it (message f2f86ea0): finish u3 only; u4/u5/u6 skipped
+**Git Name**: Devin AI
+
+---
+
+## Unit Skipped
+**Timestamp**: 2026-12-14T19:48:39Z
+**Event**: UNIT_SKIPPED
+**Stage**: functional-design
+**Unit**: u6-tenant-administration
+**Reason**: Product owner directive (message f2f86ea0): "Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" — u3 finished through Code Generation approval; u4/u5/u6 and the Operation phase are skipped by owner request.
+**Run floor**: WORKFLOW_STARTED:2026-12-14T00:26:55Z#1
+
+---
+
+## Unit Skipped
+**Timestamp**: 2026-12-14T19:48:40Z
+**Event**: UNIT_SKIPPED
+**Stage**: nfr-requirements
+**Unit**: u6-tenant-administration
+**Reason**: Product owner directive (message f2f86ea0): "Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" — u3 finished through Code Generation approval; u4/u5/u6 and the Operation phase are skipped by owner request.
+**Run floor**: WORKFLOW_STARTED:2026-12-14T00:26:55Z#1
+
+---
+
+## Unit Skipped
+**Timestamp**: 2026-12-14T19:48:42Z
+**Event**: UNIT_SKIPPED
+**Stage**: nfr-design
+**Unit**: u6-tenant-administration
+**Reason**: Product owner directive (message f2f86ea0): "Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" — u3 finished through Code Generation approval; u4/u5/u6 and the Operation phase are skipped by owner request.
+**Run floor**: WORKFLOW_STARTED:2026-12-14T00:26:55Z#1
+
+---
+
+## Unit Skipped
+**Timestamp**: 2026-12-14T19:48:43Z
+**Event**: UNIT_SKIPPED
+**Stage**: infrastructure-design
+**Unit**: u6-tenant-administration
+**Reason**: Product owner directive (message f2f86ea0): "Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" — u3 finished through Code Generation approval; u4/u5/u6 and the Operation phase are skipped by owner request.
+**Run floor**: WORKFLOW_STARTED:2026-12-14T00:26:55Z#1
+
+---
+
+## Unit Skipped
+**Timestamp**: 2026-12-14T19:48:44Z
+**Event**: UNIT_SKIPPED
+**Stage**: functional-design
+**Unit**: u5-expense-management
+**Reason**: Product owner directive (message f2f86ea0): "Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" — u3 finished through Code Generation approval; u4/u5/u6 and the Operation phase are skipped by owner request.
+**Run floor**: WORKFLOW_STARTED:2026-12-14T00:26:55Z#1
+
+---
+
+## Unit Skipped
+**Timestamp**: 2026-12-14T19:48:46Z
+**Event**: UNIT_SKIPPED
+**Stage**: nfr-requirements
+**Unit**: u5-expense-management
+**Reason**: Product owner directive (message f2f86ea0): "Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" — u3 finished through Code Generation approval; u4/u5/u6 and the Operation phase are skipped by owner request.
+**Run floor**: WORKFLOW_STARTED:2026-12-14T00:26:55Z#1
+
+---
+
+## Unit Skipped
+**Timestamp**: 2026-12-14T19:48:47Z
+**Event**: UNIT_SKIPPED
+**Stage**: nfr-design
+**Unit**: u5-expense-management
+**Reason**: Product owner directive (message f2f86ea0): "Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" — u3 finished through Code Generation approval; u4/u5/u6 and the Operation phase are skipped by owner request.
+**Run floor**: WORKFLOW_STARTED:2026-12-14T00:26:55Z#1
+
+---
+
+## Unit Skipped
+**Timestamp**: 2026-12-14T19:48:48Z
+**Event**: UNIT_SKIPPED
+**Stage**: infrastructure-design
+**Unit**: u5-expense-management
+**Reason**: Product owner directive (message f2f86ea0): "Finish the Unit they are now and finish the intent at the end of Construction, marking it as completed" — u3 finished through Code Generation approval; u4/u5/u6 and the Operation phase are skipped by owner request.
+**Run floor**: WORKFLOW_STARTED:2026-12-14T00:26:55Z#1
+
+---
+
+## Error Logged
+**Timestamp**: 2026-12-14T19:49:27Z
+**Event**: ERROR_LOGGED
+**Tool**: aidlc-state
+**Command**: aidlc-state engine state approve functional-design --user-input Approve --message f2f86ea0 --project-dir <project-dir>
+**Error**: Cannot record this approval: message f2f86ea0 arrived before the last approval or decision (2026-12-14T19:46:19Z), so it is spent. Only a message the person sent after it can answer this question.
+
+---
+
+## Human Turn
+**Timestamp**: 2026-12-14T19:50:11Z
+**Event**: HUMAN_TURN
+**Session**: rune-chair
+**Origin**: person
+**Source**: typed
+**Message Id**: 811c4e4e
+**Open Questions**: 8920f82c, 2d18011d, 72d6fef3, cce289af, a74f3821, 181b27b5, 0ecf502d, d88562ed, e9b9e9c8, 344ecf67, 1e22b3e6, 466133ef, 5909864f, ff59fbb6, d8a9f20d, 6cc6c8ac
+
+---
+
+## Gate Approved
+**Timestamp**: 2026-12-14T19:50:17Z
+**Event**: GATE_APPROVED
+**Stage**: functional-design
+**User Input**: Approve
+**Person Reply**: Approve
+**Message Id**: 811c4e4e
+**Review Finding Dispositions**: {"version":1,"dispositions":[{"artifact":"aidlc/spaces/default/intents/261214-expense-approval-api/construction/u2-audit-trail/functional-design/functional-spec.md","id":"R-01","fingerprint":"sha256:aae1f4f28bdad4560a5b3594c9fc782ef9ab059eb133d3bd6db80234b7aaaeb8","status":"Accepted risk","decided_at_severity":"Minor","reviewed_record":{"path":".aidlc-engine/reviews/functional-design/units/u2-audit-trail/ab0186e8afd22948/1.json","digest":"sha256:0fb98928febce1c88c4f4da654a6ce38d286daeb32c8273509bf7861dcf0b77a"}},{"artifact":"aidlc/spaces/default/intents/261214-expense-approval-api/construction…
+**Brief Digest**: none
+**Git Name**: Devin AI
+
+---
+
+## Error Logged
+**Timestamp**: 2026-12-14T19:50:45Z
+**Event**: ERROR_LOGGED
+**Tool**: aidlc-state
+**Command**: aidlc-state engine state approve nfr-requirements --user-input Approve --message 811c4e4e --project-dir <project-dir>
+**Error**: Cannot record this approval: message 811c4e4e arrived before the last approval or decision (2026-12-14T19:50:17Z), so it is spent. Only a message the person sent after it can answer this question.
+
+---
+
+## Human Turn
+**Timestamp**: 2026-12-14T19:51:24Z
+**Event**: HUMAN_TURN
+**Session**: rune-chair
+**Origin**: person
+**Source**: typed
+**Message Id**: e8eb04c4
+**Open Questions**: 8920f82c, 2d18011d, 72d6fef3, cce289af, 0ecf502d, d88562ed, e9b9e9c8, 344ecf67, 1e22b3e6, 466133ef, 5909864f, ff59fbb6, d8a9f20d, c9d2c6d7
+
+---
+
+## Gate Approved
+**Timestamp**: 2026-12-14T19:51:28Z
+**Event**: GATE_APPROVED
+**Stage**: nfr-requirements
+**User Input**: Approve
+**Person Reply**: Approve
+**Message Id**: e8eb04c4
+**Review Finding Dispositions**: {"version":1,"dispositions":[{"artifact":"aidlc/spaces/default/intents/261214-expense-approval-api/construction/u2-audit-trail/nfr-requirements/security-requirements.md","id":"R-01","fingerprint":"sha256:7762d2279fa5b1e7e724081791f71384748a203898f96a8ff1a8aa9925359980","status":"Accepted risk","decided_at_severity":"Minor","reviewed_record":{"path":".aidlc-engine/reviews/nfr-requirements/units/u2-audit-trail/ab0186e8afd22948/1.json","digest":"sha256:e11fdb41bce304a3cb01caebe49f306ec231f8cf266d425f4271bff101d13f5e"}},{"artifact":"aidlc/spaces/default/intents/261214-expense-approval-api/construc…
+**Brief Digest**: none
+**Git Name**: Devin AI
+
+---
+
+## Error Logged
+**Timestamp**: 2026-12-14T19:51:45Z
+**Event**: ERROR_LOGGED
+**Tool**: aidlc-state
+**Command**: aidlc-state engine state approve nfr-design --user-input Approve --message e8eb04c4 --project-dir <project-dir>
+**Error**: Cannot record this approval: message e8eb04c4 arrived before the last approval or decision (2026-12-14T19:51:28Z), so it is spent. Only a message the person sent after it can answer this question.
+
+---
+
+## Human Turn
+**Timestamp**: 2026-12-14T19:52:15Z
+**Event**: HUMAN_TURN
+**Session**: rune-chair
+**Origin**: person
+**Source**: typed
+**Message Id**: d959962b
+**Open Questions**: 2d18011d, 72d6fef3, cce289af, 344ecf67, 1e22b3e6, 466133ef, 5909864f, ff59fbb6, 79c4373f
+
+---
+
+## Gate Approved
+**Timestamp**: 2026-12-14T19:52:19Z
+**Event**: GATE_APPROVED
+**Stage**: nfr-design
+**User Input**: Approve
+**Person Reply**: Approve
+**Message Id**: d959962b
+**Review Finding Dispositions**: {"version":1,"dispositions":[{"artifact":"aidlc/spaces/default/intents/261214-expense-approval-api/construction/u2-audit-trail/nfr-design/security-design.md","id":"R-01","fingerprint":"sha256:8fb9858af82597bfd7ca4eb776e4c4af1343298c73b1db54dd77c2d8c297f9c6","status":"Accepted risk","decided_at_severity":"Minor","reviewed_record":{"path":".aidlc-engine/reviews/nfr-design/units/u2-audit-trail/ab0186e8afd22948/1.json","digest":"sha256:9bd8a70519305c121bcea0943d2bf2de80b4dab39e89ff2cf2ac63abaee6c115"}},{"artifact":"aidlc/spaces/default/intents/261214-expense-approval-api/construction/u2-audit-trai…
+**Brief Digest**: none
+**Git Name**: Devin AI
+
+---
+
+## Error Logged
+**Timestamp**: 2026-12-14T19:52:37Z
+**Event**: ERROR_LOGGED
+**Tool**: aidlc-state
+**Command**: aidlc-state engine state approve infrastructure-design --user-input Approve --project-dir <project-dir>
+**Error**: Cannot approve "infrastructure-design" because no new human reply has been received for this approval question. Wait for the human to type their choice, then retry the approval. The person has not answered yet: end your turn; their next reply answers it.
+
+---
+
+## Human Turn
+**Timestamp**: 2026-12-14T19:53:06Z
+**Event**: HUMAN_TURN
+**Session**: rune-chair
+**Origin**: person
+**Source**: typed
+**Message Id**: afd765e2
+**Open Questions**: 72d6fef3, cce289af, 466133ef, 5909864f, ff59fbb6, 67546130
+
+---
+
+## Gate Approved
+**Timestamp**: 2026-12-14T19:53:10Z
+**Event**: GATE_APPROVED
+**Stage**: infrastructure-design
+**User Input**: Approve
+**Person Reply**: Approve
+**Message Id**: afd765e2
+**Review Finding Dispositions**: {"version":1,"dispositions":[{"artifact":"aidlc/spaces/default/intents/261214-expense-approval-api/construction/u2-audit-trail/infrastructure-design/cicd-pipeline.md","id":"R-00","fingerprint":"sha256:6798bcbd702b5946c5a99ed46572dd03066ccf61e136667b326a4556439163d1","status":"Accepted risk","decided_at_severity":"Major","reviewed_record":{"path":".aidlc-engine/reviews/infrastructure-design/units/u2-audit-trail/ab0186e8afd22948/1.json","digest":"sha256:5f4673757ba7ac48737f8c468e147b8402a168a6ab1d05efef8a9b5e8f7fa8d4"}},{"artifact":"aidlc/spaces/default/intents/261214-expense-approval-api/constr…
+**Brief Digest**: none
+**Git Name**: Devin AI
+
+---
+
+## Error Logged
+**Timestamp**: 2026-12-14T20:01:41Z
+**Event**: ERROR_LOGGED
+**Tool**: aidlc-bolt
+**Command**: aidlc-bolt engine bolt checkpoint --unit u3-identity-access --kind unit --action verify
+**Error**: Construction checkpoint is not ready: Construction Checkpoints: enabled requires solo Units with an in-scope source-producing stage. No applicable stage supplies the Unit's source manifest.
+
+---
+
+## Error Logged
+**Timestamp**: 2026-12-14T20:01:45Z
+**Event**: ERROR_LOGGED
+**Tool**: aidlc-bolt
+**Command**: aidlc-bolt engine bolt checkpoint --unit u3-identity-access --kind unit --action verify
+**Error**: Construction checkpoint is not ready: Construction Checkpoints: enabled requires solo Units with an in-scope source-producing stage. No applicable stage supplies the Unit's source manifest.
+
+---
+
+## Error Logged
+**Timestamp**: 2026-12-14T20:01:48Z
+**Event**: ERROR_LOGGED
+**Tool**: aidlc-bolt
+**Command**: aidlc-bolt engine bolt checkpoint --unit u3-identity-access --kind unit --action verify
+**Error**: Construction checkpoint is not ready: Construction Checkpoints: enabled requires solo Units with an in-scope source-producing stage. No applicable stage supplies the Unit's source manifest.
+
+---
+
+## Human Turn
+**Timestamp**: 2026-12-14T20:07:46Z
+**Event**: HUMAN_TURN
+**Session**: rune-chair
+**Origin**: person
+**Source**: picker
+**Picked**: ["Accept failure"]
+**Message Id**: b2397090
+**Open Questions**: ff59fbb6
+
+---
+
+## Human Turn
+**Timestamp**: 2026-12-14T20:08:35Z
+**Event**: HUMAN_TURN
+**Session**: rune-chair
+**Origin**: person
+**Source**: typed
+**Message Id**: a2756282
+**Open Questions**: ff59fbb6
+
+---
+
+## Gate Approved
+**Timestamp**: 2026-12-14T20:08:42Z
+**Event**: GATE_APPROVED
+**Stage**: build-and-test
+**User Input**: Approve
+**Brief Digest**: none
+
+---
+
+## Stage Skip
+**Timestamp**: 2026-12-14T20:08:56Z
+**Event**: STAGE_SKIPPED
+**Stage**: ci-pipeline
+**Reason**: the person asked to skip it (message a2756282): skip CI Pipeline and every remaining Operation stage
+**Skip Kind**: conditional-runtime
+**Git Name**: Devin AI
+
+---
+
+## Phase Completion
+**Timestamp**: 2026-12-14T20:08:56Z
+**Event**: PHASE_COMPLETED
+**From phase**: construction
+**To phase**: operation
+**Stages completed**: 21
+
+---
+
+## Stage Skip
+**Timestamp**: 2026-12-14T20:09:09Z
+**Event**: STAGE_SKIPPED
+**Stage**: deployment-pipeline
+**Reason**: Product owner directive (message a2756282): "skip CI Pipeline and every remaining Operation stage and complete the workflow through the engine"
+**Skip Kind**: conditional-runtime
+
+---
+
+## Stage Skip
+**Timestamp**: 2026-12-14T20:09:11Z
+**Event**: STAGE_SKIPPED
+**Stage**: environment-provisioning
+**Reason**: Product owner directive (message a2756282): "skip CI Pipeline and every remaining Operation stage and complete the workflow through the engine"
+**Skip Kind**: conditional-runtime
+
+---
+
+## Stage Skip
+**Timestamp**: 2026-12-14T20:09:12Z
+**Event**: STAGE_SKIPPED
+**Stage**: deployment-execution
+**Reason**: Product owner directive (message a2756282): "skip CI Pipeline and every remaining Operation stage and complete the workflow through the engine"
+**Skip Kind**: conditional-runtime
+
+---
+
+## Stage Skip
+**Timestamp**: 2026-12-14T20:09:13Z
+**Event**: STAGE_SKIPPED
+**Stage**: observability-setup
+**Reason**: Product owner directive (message a2756282): "skip CI Pipeline and every remaining Operation stage and complete the workflow through the engine"
+**Skip Kind**: conditional-runtime
+
+---
+
+## Stage Skip
+**Timestamp**: 2026-12-14T20:09:14Z
+**Event**: STAGE_SKIPPED
+**Stage**: incident-response
+**Reason**: Product owner directive (message a2756282): "skip CI Pipeline and every remaining Operation stage and complete the workflow through the engine"
+**Skip Kind**: conditional-runtime
+
+---
+
+## Stage Skip
+**Timestamp**: 2026-12-14T20:09:16Z
+**Event**: STAGE_SKIPPED
+**Stage**: performance-validation
+**Reason**: Product owner directive (message a2756282): "skip CI Pipeline and every remaining Operation stage and complete the workflow through the engine"
+**Skip Kind**: conditional-runtime
+
+---
+
+## Stage Skip
+**Timestamp**: 2026-12-14T20:09:17Z
+**Event**: STAGE_SKIPPED
+**Stage**: feedback-optimization
+**Reason**: Product owner directive (message a2756282): "skip CI Pipeline and every remaining Operation stage and complete the workflow through the engine"
+**Skip Kind**: conditional-runtime
+
+---
+
+## Phase Completion
+**Timestamp**: 2026-12-14T20:09:17Z
+**Event**: PHASE_COMPLETED
+**From phase**: operation
+**To phase**: (end)
+**Stages completed**: 21
+
+---
+
+## Workflow Completion
+**Timestamp**: 2026-12-14T20:09:17Z
+**Event**: WORKFLOW_COMPLETED
+**Scope**: enterprise
+**Details**: Scope: enterprise, final stage feedback-optimization skipped
+**Reason**: Product owner directive (message a2756282): "skip CI Pipeline and every remaining Operation stage and complete the workflow through the engine"
+
+---
+
+## AUTONOMY_MODE_SET
+## Autonomy Mode Set
+**Timestamp**: 2026-12-14T10:18:07Z
+**Event**: AUTONOMY_MODE_SET
+**Mode**: autonomous
+**Message Id**: 043eed95
+
+---
+
+## ERROR_LOGGED / *_BLOCKED / SENSOR_FAILED — grouped by first message line
+  61 SENSOR_FAILED: ?
+  32 PLAN_APPROVAL_BLOCKED: plan-approval-guard
+  11 REVIEWER_SCOPE_BLOCKED: reviewer-scope
+   7 REVIEW_FREEZE_BLOCKED: review-freeze
+   5 ERROR_LOGGED: Summary confirmation requires --questions-file <path> so the receipt can bind to the reviewed answers.
+   4 ERROR_LOGGED: Cannot record the summary choice because no matching unanswered summary question exists for this stage and work item. Record the question be
+   3 ERROR_LOGGED: Cannot record a verdict for review iteration 1 on "contract-design" because no pending request with that number exists. Start or retry that 
+   3 ERROR_LOGGED: Cannot record the verdict for "functional-design" because its output documents changed after review iteration 1 started. Request it again so
+   3 ERROR_LOGGED: Summary confirmation section in aidlc/spaces/default/intents/261214-expense-approval-api/construction/u1-foundation/nfr-requirements/nfr-req
+   3 ERROR_LOGGED: Summary confirmation section in aidlc/spaces/default/intents/261214-expense-approval-api/construction/u3-identity-access/functional-design/f
+   3 ERROR_LOGGED: Construction checkpoint is not ready: Construction Checkpoints: enabled requires solo Units with an in-scope source-producing stage. No appl
+   2 ERROR_LOGGED: Summary confirmation section in aidlc/spaces/default/intents/261214-expense-approval-api/ideation/market-research/market-research-questions.
+   2 ERROR_LOGGED: Cannot start review for "functional-design": 5 applicable units have no questions file or summary confirmation (u2-audit-trail, u3-identity-
+   2 ERROR_LOGGED: Refusing REVIEW_COMPLETED for "functional-design": the findings report could not be read: the findings report could not be read: New finding
+   2 ERROR_LOGGED: Refusing REVIEW_COMPLETED for "nfr-design": the findings report could not be read: a Prior findings row names an ID the review context does 
+   2 ERROR_LOGGED: Refusing REVIEW_COMPLETED for "infrastructure-design": the reviewer appendix must contain exactly one Reviewer line matching the requested r
+   2 SYSTEM_INSTALL_BLOCKED: plan-approval-guard
+   2 ERROR_LOGGED: Refusing REVIEW_COMPLETED for "code-generation": the findings report could not be read: aidlc/spaces/default/intents/261214-expense-approval
+   2 ERROR_LOGGED: Summary confirmation section in aidlc/spaces/default/intents/261214-expense-approval-api/construction/u3-identity-access/nfr-requirements/nf
+   2 ERROR_LOGGED: Plan Approval questions file must be the active target's canonical file: aidlc/spaces/default/intents/261214-expense-approval-api/constructi
+   2 ERROR_LOGGED: Missing --stage <slug>
+   1 ERROR_LOGGED: Unknown --checkpoint "batch-1". Accepted: summary-confirmation, plan-approval, verification-command, construction-policy
+   1 ERROR_LOGGED: Summary confirmation section in aidlc/spaces/default/intents/261214-expense-approval-api/inception/user-stories/user-stories-questions.md mu
+   1 ERROR_LOGGED: Refusing REVIEW_COMPLETED for "user-stories": the reviewer appendix must contain exactly one canonical verdict line matching --verdict.
+   1 ERROR_LOGGED: Refusing REVIEW_COMPLETED for "user-stories": the findings report could not be read: aidlc/spaces/default/intents/261214-expense-approval-ap
+   1 ERROR_LOGGED: Cannot start review for "domain-design": <project-dir>/aidlc/spaces/default/intents/261214-expense-approval-api/inception/domain-design/doma
+   1 ERROR_LOGGED: Summary confirmation section in aidlc/spaces/default/intents/261214-expense-approval-api/inception/domain-design/domain-design-questions.md 
+   1 ERROR_LOGGED: Cannot record the verdict for "domain-design" because its output documents changed after review iteration 1 started. Request it again so the
+   1 ERROR_LOGGED: Refusing REVIEW_COMPLETED for "domain-design": the reviewer appendix must contain exactly one Reviewer line matching the requested reviewer.
+   1 ERROR_LOGGED: Refusing REVIEW_COMPLETED for "domain-design": the review must contain exactly one Iteration line.
+   1 ERROR_LOGGED: Cannot record review for "contract-design": the review file .aidlc-engine/reviews/contract-design/stage/arch-r3d5e7f9/contract-summary.revie
+   1 ERROR_LOGGED: Refusing REVIEW_COMPLETED for "contract-design": the findings report could not be read: aidlc/spaces/default/intents/261214-expense-approval
+   1 ERROR_LOGGED: Cannot start review for "functional-design": no fresh human-backed consolidated summary confirmation is recorded. Present the summary and re
+   1 ERROR_LOGGED: Summary confirmation section in aidlc/spaces/default/intents/261214-expense-approval-api/construction/u1-foundation/functional-design/functi
+   1 ERROR_LOGGED: Cannot record the summary choice because no human reply has arrived since the last decision. End the turn, wait for the human's choice, then
+   1 ERROR_LOGGED: Cannot start review for "functional-design": this stage's output documents <project-dir>/aidlc/spaces/default/intents/261214-expense-approva
+   1 ERROR_LOGGED: Cannot start review for "functional-design": this stage's output document <project-dir>/aidlc/spaces/default/intents/261214-expense-approval
+   1 ERROR_LOGGED: Cannot record this decision: "--text" is not an option of log decision. It takes --batch-file, --checkpoint, --command, --command-file, --de
+   1 ERROR_LOGGED: Cannot record the summary choice because --details "Confirmed: Q1 app-level TenantContext scoping + split DB roles (RLS deferred); Q2 adviso
+   1 ERROR_LOGGED: Cannot start review for "nfr-requirements": this stage's output document <project-dir>/aidlc/spaces/default/intents/261214-expense-approval-
+   1 ERROR_LOGGED: Refusing REVIEW_COMPLETED for "nfr-requirements": the findings report could not be read: the findings report could not be read: the Prior fi
+   1 ERROR_LOGGED: Missing --reviewer <agent>
+   1 ERROR_LOGGED: Starting a review requires --iteration <positive integer>.
+   1 ERROR_LOGGED: Cannot start review for "infrastructure-design": this stage's output document <project-dir>/aidlc/spaces/default/intents/261214-expense-appr
+   1 ERROR_LOGGED: Refusing review retry for "infrastructure-design": declared artifacts no longer match the bytes from REVIEW_REQUESTED iteration 1. A retry r
+   1 ERROR_LOGGED: Refusing REVIEW_COMPLETED for "infrastructure-design": the reviewer appendix must contain exactly one canonical verdict line matching --verd
+   1 ERROR_LOGGED: Cannot record REVIEW_REQUESTED for "code-generation": unit "u1-foundation" has no valid source manifest at aidlc/spaces/default/intents/2612
+   1 ERROR_LOGGED: Refusing REVIEW_COMPLETED for "code-generation": the findings report could not be read: the findings report could not be read: the New findi
+   1 ERROR_LOGGED: Summary confirmation questions file must be inside the active intent record: construction/u2-audit-trail/functional-design/functional-design
+   1 ERROR_LOGGED: Summary confirmation section in aidlc/spaces/default/intents/261214-expense-approval-api/construction/u2-audit-trail/functional-design/funct
+   1 ERROR_LOGGED: Refusing REVIEW_COMPLETED for "functional-design": the findings report could not be read: the findings report could not be read: Prior findi
+   1 ERROR_LOGGED: Refusing review retry for "nfr-design": declared artifacts no longer match the bytes from REVIEW_REQUESTED iteration 1. A retry re-dispatche
+   1 ERROR_LOGGED: Cannot record this answer: "--question-id" is not an option of log answer. It takes --batch-file, --checkpoint, --collaborators, --command, 
+   1 ERROR_LOGGED: --summary-confirmation expects a value, got another flag: "--details". Did you forget the value?
+   1 ERROR_LOGGED: A setting (--summary-confirmation) rides only an Approve Plan: run the setter on its own first (`aidlc engine config set` with --message <id
+   1 ERROR_LOGGED: Refusing REVIEW_COMPLETED for "infrastructure-design": the review must contain exactly one Iteration line.
+   1 ERROR_LOGGED: Refusing REVIEW_COMPLETED for "infrastructure-design": the findings report could not be read: aidlc/spaces/default/intents/261214-expense-ap
+   1 ERROR_LOGGED: Refusing to complete unit "u2-audit-trail" for "infrastructure-design": it is not the active unit (no unit is active; start it first with `a
+   1 ERROR_LOGGED: Usage: aidlc-state.ts get [--optional] <field>
+   1 ERROR_LOGGED: Construction checkpoint is not ready: code-generation: current Unit completion evidence is missing or stale. code-generation: current artifa
+   1 ERROR_LOGGED: Construction checkpoint is not ready: code-generation: current Unit completion evidence is missing or stale.
+   1 ERROR_LOGGED: Refusing to complete unit "u2-audit-trail" for "code-generation": it is not the active unit (no unit is active; start it first with `aidlc e
+   1 ERROR_LOGGED: Cannot record REVIEW_REQUESTED for "code-generation": unit "u7-delivery-packaging" has no valid source manifest at aidlc/spaces/default/inte
+   1 ERROR_LOGGED: Summary confirmation questions file must be inside the active intent record: construction/u3-identity-access/functional-design/functional-de
+   1 ERROR_LOGGED: Refusing REVIEW_COMPLETED for "functional-design": the findings report could not be read: aidlc/spaces/default/intents/261214-expense-approv
+   1 ERROR_LOGGED: Refusing to complete unit "u3-identity-access" for "functional-design": it is not the active unit (no unit is active; start it first with `a
+   1 ERROR_LOGGED: Cannot record the verdict for "nfr-requirements" because its output documents changed after review iteration 1 started. Request it again so 
+   1 ERROR_LOGGED: Refusing REVIEW_COMPLETED for "nfr-requirements": the review must contain exactly one Iteration line.
+   1 ERROR_LOGGED: Refusing to record Plan Approval: received reply "Approve Plan — carrying-on directive". Valid choices are "Approve Plan" or "Request Change
+   1 ERROR_LOGGED: Plan Approval requires the current Testing Contract: code-generation-plan.md has no ```json block under a `## Testing Contract` heading. Run
+   1 ERROR_LOGGED: The person has not replied to the plan question since it was shown. End the turn, wait for their reply, then record the choice they made.
+   1 ERROR_LOGGED: Stage status cannot be changed with aidlc-state.ts complete-workflow because that bypasses the workflow's completion and approval checks. Us
+   1 ERROR_LOGGED: Stage status cannot be changed with aidlc-state.ts skip because that bypasses the workflow's completion and approval checks. Use aidlc engin
+   1 ERROR_LOGGED: Cannot record this approval: message f2f86ea0 arrived before the last approval or decision (2026-12-14T19:46:19Z), so it is spent. Only a me
+   1 ERROR_LOGGED: Cannot record this approval: message 811c4e4e arrived before the last approval or decision (2026-12-14T19:50:17Z), so it is spent. Only a me
+   1 ERROR_LOGGED: Cannot record this approval: message e8eb04c4 arrived before the last approval or decision (2026-12-14T19:51:28Z), so it is spent. Only a me
+   1 ERROR_LOGGED: Cannot approve "infrastructure-design" because no new human reply has been received for this approval question. Wait for the human to type t

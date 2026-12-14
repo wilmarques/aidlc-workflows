@@ -1,0 +1,73 @@
+........................................................................ [ 20%]
+........................................................................ [ 41%]
+........................................................................ [ 62%]
+........................................................................ [ 83%]
+.........................................................                [100%]
+=============================== warnings summary ===============================
+tests/auth/unit/test_tokens.py::test_alg_confusion_refused
+  <project>/.venv/lib/python3.13/site-packages/jwt/api_jwt.py:149: InsecureKeyLengthWarning: The HMAC key is 37 bytes long, which is below the minimum recommended length of 48 bytes for SHA384. See RFC 7518 Section 3.2.
+    return self._jws.encode(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================================ tests coverage ================================
+______________ coverage: platform darwin, python 3.13.18-final-0 _______________
+
+Name                                  Stmts   Miss Branch BrPart  Cover   Missing
+---------------------------------------------------------------------------------
+src/app/__init__.py                       0      0      0      0   100%
+src/app/api/__init__.py                   0      0      0      0   100%
+src/app/api/audit.py                     38      1      2      1    95%   85
+src/app/api/auth.py                      55      8      4      2    83%   70, 78, 102, 119, 127, 139-148
+src/app/api/openapi_ext.py               33      2     12      2    91%   77, 90
+src/app/api/probes.py                    20      1      2      1    91%   33
+src/app/api/spec.py                      23      3      0      0    87%   33-35
+src/app/api/users.py                     69      9      2      1    86%   77, 97, 116, 133-143, 154-157, 170-177
+src/app/audit/__init__.py                 0      0      0      0   100%
+src/app/audit/canon.py                   26      1      6      1    94%   84
+src/app/audit/models.py                  28      0      0      0   100%
+src/app/audit/service.py                 55      4      6      3    89%   203, 229, 257, 275
+src/app/audit/sink.py                    18      0      0      0   100%
+src/app/audit/verify.py                  87     11     24      2    88%   47-66, 131, 164-165, 248-249, 253
+src/app/auth/__init__.py                  0      0      0      0   100%
+src/app/auth/constants.py                37      0      0      0   100%
+src/app/auth/credentials.py              32      0      2      0   100%
+src/app/auth/keys.py                     49      3     18      2    93%   66-67, 94, 100->106
+src/app/auth/livecheck.py                65      8     18      4    86%   51-52, 77, 80-81, 83, 96, 137
+src/app/auth/models.py                   24      0      0      0   100%
+src/app/auth/service.py                 136     15     34      7    85%   241-257, 296->298, 299, 301, 316, 363, 389-390, 427
+src/app/auth/sessions.py                 80      3     16      3    94%   219, 234->236, 255-256
+src/app/auth/tokens.py                   42      3     12      3    89%   78, 104, 123
+src/app/core/__init__.py                  0      0      0      0   100%
+src/app/core/config.py                   10      0      0      0   100%
+src/app/core/context.py                  13      0      0      0   100%
+src/app/core/envelope.py                 35      0     10      1    98%   86->88
+src/app/core/errors.py                   20      0      2      0   100%
+src/app/core/logging.py                  32      1      4      0    97%   132
+src/app/db/__init__.py                    0      0      0      0   100%
+src/app/db/metadata.py                    9      0      2      0   100%
+src/app/db/session.py                    33      2      2      1    91%   74, 83
+src/app/deps.py                          21      3      6      3    78%   21, 29, 39
+src/app/main.py                         115     17     26      4    85%   110-121, 123->exit, 161, 239-261, 268, 272
+src/app/middleware/__init__.py            0      0      0      0   100%
+src/app/middleware/authn.py              76      0     18      0   100%
+src/app/middleware/body_cap.py           46      7     14      3    83%   43-51, 56-63, 71, 74
+src/app/middleware/correlation.py        38      2      6      0    95%   76-77
+src/app/middleware/pipeline.py           22      0      0      0   100%
+src/app/middleware/rate_limit.py         30      0      6      0   100%
+src/app/middleware/routes.py             39      0      6      0   100%
+src/app/middleware/session_open.py       42      5     10      1    85%   55-65, 70
+src/app/middleware/tenant_gate.py       211     13     70      7    92%   103, 134, 139-142, 222-223, 252, 258, 278-279, 368-370
+src/app/migrate.py                       73      4     14      5    90%   45, 94, 146->exit, 154, 172
+src/app/observability/__init__.py         0      0      0      0   100%
+src/app/observability/access_log.py      33      0      6      0   100%
+src/app/observability/metrics.py         54      0      8      1    98%   156->158
+src/app/ports.py                         59      0      0      0   100%
+src/app/registry.py                      59      1     16      1    97%   83
+src/app/users/__init__.py                 0      0      0      0   100%
+src/app/users/models.py                  30      0      0      0   100%
+src/app/users/service.py                133      7     40      8    91%   69, 77, 176, 217, 247, 250, 252, 307->310
+---------------------------------------------------------------------------------
+TOTAL                                  2150    134    424     67    92%
+Required test coverage of 80% reached. Total coverage: 91.88%
+345 passed, 1 warning in 12.29s
+rc=0
