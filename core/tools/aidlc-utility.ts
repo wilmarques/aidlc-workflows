@@ -5635,8 +5635,9 @@ export async function collectDoctorReport(
     // `projectRcf` is null when the file is unreadable — the user-row branch
     // below then treats every user-side override as still imported.
     let projectRcf: Record<string, unknown> | null = null;
+    let parsedProject: unknown;
     try {
-      const parsedProject = JSON.parse(
+      parsedProject = JSON.parse(
         readFileSync(join(projectDir, harness, "config.json"), "utf-8"),
       );
       const projectAudit = auditDevinImportConfig(parsedProject);
@@ -5751,6 +5752,39 @@ export async function collectDoctorReport(
         });
       }
     }
+    const localConfigPath = ".devin/config.local.json";
+    let localConfig: unknown;
+    try {
+      localConfig = JSON.parse(readFileSync(join(projectDir, localConfigPath), "utf-8"));
+    } catch {
+      // This optional file may be missing or unparseable.
+    }
+    const respectsGitignore = [
+      [".devin/config.json", parsedProject],
+      [localConfigPath, localConfig],
+      [userConfigPath, userConfig],
+    ] as const;
+    const gitignorePaths = respectsGitignore
+      .filter(([, config]) =>
+        config !== null &&
+        typeof config === "object" &&
+        "respect_gitignore" in config &&
+        config.respect_gitignore === true,
+      )
+      .map(([path]) => `\`${path}\``);
+    results.push(
+      gitignorePaths.length > 0
+        ? {
+            pass: false,
+            severity: "warn",
+            label: `Devin respect_gitignore: true in ${gitignorePaths.join(", ")}; native file writes to git-ignored .aidlc-engine/ transport files may be refused`,
+            fix: "set respect_gitignore: false in your Devin CLI config, or enable Devin Local > Gitignore access in Devin Desktop; this weakens Devin's protection for other git-ignored files such as .env",
+          }
+        : {
+            pass: true,
+            label: "Devin respect_gitignore: not set to true in the checked Devin configs",
+          },
+    );
     // Three independent Devin host rows:
     //   1. Devin host availability — passes when the standalone CLI is on
     //      PATH or the Desktop editor application exists; fails when

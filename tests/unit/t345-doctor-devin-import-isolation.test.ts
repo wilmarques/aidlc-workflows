@@ -13,7 +13,7 @@
 //     project ships the full seven-key block. Absent user file = pass, so the
 //     row count is stable.
 //
-// No Devin binary involved — both rows are pure file reads.
+// Also checks the Gitignore advisory across the project, local, and user layers.
 
 import { describe, expect, test, afterEach } from "bun:test";
 import { spawnSync } from "node:child_process";
@@ -30,6 +30,7 @@ import {
 const BUN = process.execPath;
 const DEVIN_ROOT = join(REPO_ROOT, "dist", "devin");
 const PROJECT_LABEL = "Devin compatibility imports:";
+const GITIGNORE_LABEL = "Devin respect_gitignore:";
 const OLD_THREE_KEY = { cursor: false, windsurf: false, claude: false };
 
 const created: string[] = [];
@@ -95,6 +96,7 @@ function runDoctor(
   proj: string,
   userConfig?: Record<string, unknown>,
   devinVersion: string | "none" = "none",
+  label = PROJECT_LABEL,
 ): DoctorRow[] {
   const xdg = mkdtempSync(join(tmpdir(), "t345-xdg-"));
   created.push(xdg);
@@ -125,7 +127,7 @@ function runDoctor(
   // deliberately unparsable config.json may fail other checks — the JSON
   // envelope's check rows are the observable under test.
   const envelope = JSON.parse(r.stdout) as { data: { checks: DoctorRow[] } };
-  return envelope.data.checks.filter((row) => row.label.startsWith(PROJECT_LABEL));
+  return envelope.data.checks.filter((row) => row.label.startsWith(label));
 }
 
 describe("t345 doctor Devin read_config_from import-isolation rows", () => {
@@ -244,6 +246,57 @@ describe("t345 doctor Devin read_config_from import-isolation rows", () => {
     expect(row!.label).toBe(
       "Devin compatibility imports: no user-level read_config_from override",
     );
+  });
+});
+
+describe("t345 doctor Devin respect_gitignore advisory", () => {
+  test("passes when respect_gitignore is absent or false", () => {
+    const proj = setupDevinInstall();
+    const absent = runDoctor(proj, undefined, "none", GITIGNORE_LABEL);
+    expect(absent).toEqual([
+      {
+        pass: true,
+        label: "Devin respect_gitignore: not set to true in the checked Devin configs",
+      },
+    ]);
+    const disabled = runDoctor(proj, { respect_gitignore: false }, "none", GITIGNORE_LABEL);
+    expect(disabled).toEqual(absent);
+  });
+
+  test.each([
+    [".devin/config.json"],
+    [".devin/config.local.json"],
+    [".devin/config.json", ".devin/config.local.json"],
+  ].map((paths) => ({ paths })))("warns for respect_gitignore: true in $paths", ({ paths }) => {
+    const proj = setupDevinInstall();
+    for (const path of paths) {
+      writeFileSync(join(proj, path), JSON.stringify({ respect_gitignore: true }));
+    }
+    const rows = runDoctor(proj, undefined, "none", GITIGNORE_LABEL);
+    expect(rows).toHaveLength(1);
+    expect(rows[0]).toMatchObject({ pass: false, severity: "warn" });
+    expect(rows[0]!.label).toContain(paths.map((path) => `\`${path}\``).join(", "));
+    expect(rows[0]!.label).toContain("git-ignored .aidlc-engine/");
+    expect(rows[0]!.fix).toContain("respect_gitignore: false");
+    expect(rows[0]!.fix).toContain("Devin Local > Gitignore access");
+    expect(rows[0]!.fix).toContain(".env");
+  });
+
+  test("warns for respect_gitignore: true in the user config", () => {
+    const proj = setupDevinInstall();
+    const rows = runDoctor(proj, { respect_gitignore: true }, "none", GITIGNORE_LABEL);
+    expect(rows).toHaveLength(1);
+    expect(rows[0]).toMatchObject({ pass: false, severity: "warn" });
+    expect(rows[0]!.label).toContain(`${join("devin", "config.json")}\``);
+    expect(rows[0]!.label).toContain("t345-xdg-");
+  });
+
+  test("skips malformed .devin/config.local.json", () => {
+    const proj = setupDevinInstall();
+    writeFileSync(join(proj, ".devin", "config.local.json"), '{"respect_gitignore": true');
+    const rows = runDoctor(proj, undefined, "none", GITIGNORE_LABEL);
+    expect(rows).toHaveLength(1);
+    expect(rows[0]).toMatchObject({ pass: true });
   });
 });
 
