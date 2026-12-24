@@ -13,7 +13,7 @@
 //     project ships the full seven-key block. Absent user file = pass, so the
 //     row count is stable.
 //
-// Also checks the Gitignore advisory across the project, local, and user layers.
+// Also checks that the Gitignore advisory applies only to the user layer.
 
 import { describe, expect, test, afterEach } from "bun:test";
 import { spawnSync } from "node:child_process";
@@ -94,7 +94,7 @@ function devinShim(root: string, version: string | "none"): string {
 // contributor's real ~/.config/devin/config.json can never participate.
 function runDoctor(
   proj: string,
-  userConfig?: Record<string, unknown>,
+  userConfig?: Record<string, unknown> | string,
   devinVersion: string | "none" = "none",
   label = PROJECT_LABEL,
 ): DoctorRow[] {
@@ -107,7 +107,11 @@ function runDoctor(
       process.platform,
     );
     mkdirSync(join(userPath, ".."), { recursive: true });
-    writeFileSync(userPath, JSON.stringify(userConfig, null, 2), "utf-8");
+    writeFileSync(
+      userPath,
+      typeof userConfig === "string" ? userConfig : JSON.stringify(userConfig, null, 2),
+      "utf-8",
+    );
   }
   const r = spawnSync(
     BUN,
@@ -256,7 +260,7 @@ describe("t345 doctor Devin respect_gitignore advisory", () => {
     expect(absent).toEqual([
       {
         pass: true,
-        label: "Devin respect_gitignore: not set to true in the checked Devin configs",
+        label: "Devin respect_gitignore: not set to true in the user Devin config",
       },
     ]);
     const disabled = runDoctor(proj, { respect_gitignore: false }, "none", GITIGNORE_LABEL);
@@ -267,34 +271,33 @@ describe("t345 doctor Devin respect_gitignore advisory", () => {
     [".devin/config.json"],
     [".devin/config.local.json"],
     [".devin/config.json", ".devin/config.local.json"],
-  ].map((paths) => ({ paths })))("warns for respect_gitignore: true in $paths", ({ paths }) => {
+  ].map((paths) => ({ paths })))("ignores respect_gitignore: true in $paths", ({ paths }) => {
     const proj = setupDevinInstall();
     for (const path of paths) {
       writeFileSync(join(proj, path), JSON.stringify({ respect_gitignore: true }));
     }
     const rows = runDoctor(proj, undefined, "none", GITIGNORE_LABEL);
     expect(rows).toHaveLength(1);
+    expect(rows[0]).toMatchObject({ pass: true });
+  });
+
+  test("warns for respect_gitignore: true in the user config", () => {
+    const proj = setupDevinInstall();
+    const rows = runDoctor(proj, { respect_gitignore: true }, "none", GITIGNORE_LABEL);
+    const xdg = created.at(-1)!;
+    const userPath = userDevinConfigPath({ XDG_CONFIG_HOME: xdg, APPDATA: join(xdg, "appdata") });
+    expect(rows).toHaveLength(1);
     expect(rows[0]).toMatchObject({ pass: false, severity: "warn" });
-    expect(rows[0]!.label).toContain(paths.map((path) => `\`${path}\``).join(", "));
+    expect(rows[0]!.label).toContain(`true in \`${userPath}\``);
     expect(rows[0]!.label).toContain("git-ignored .aidlc-engine/");
     expect(rows[0]!.fix).toContain("respect_gitignore: false");
     expect(rows[0]!.fix).toContain("Devin Local > Gitignore access");
     expect(rows[0]!.fix).toContain(".env");
   });
 
-  test("warns for respect_gitignore: true in the user config", () => {
+  test("skips malformed user config", () => {
     const proj = setupDevinInstall();
-    const rows = runDoctor(proj, { respect_gitignore: true }, "none", GITIGNORE_LABEL);
-    expect(rows).toHaveLength(1);
-    expect(rows[0]).toMatchObject({ pass: false, severity: "warn" });
-    expect(rows[0]!.label).toContain(`${join("devin", "config.json")}\``);
-    expect(rows[0]!.label).toContain("t345-xdg-");
-  });
-
-  test("skips malformed .devin/config.local.json", () => {
-    const proj = setupDevinInstall();
-    writeFileSync(join(proj, ".devin", "config.local.json"), '{"respect_gitignore": true');
-    const rows = runDoctor(proj, undefined, "none", GITIGNORE_LABEL);
+    const rows = runDoctor(proj, '{"respect_gitignore": true', "none", GITIGNORE_LABEL);
     expect(rows).toHaveLength(1);
     expect(rows[0]).toMatchObject({ pass: true });
   });
